@@ -1,0 +1,288 @@
+{
+  "E2026-R15-BAS-TEL": {
+    "close": {
+      "at": "2026-12-03T19:54:57Z",
+      "away": 1.926,
+      "home": 1.926,
+      "line": 1.0,
+      "minutes_before": 5,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 64,
+      "home": 89
+    },
+    "format": 2,
+    "line": {
+      "close": 1.0,
+      "nearer_close": null,
+      "nearer_result": null,
+      "ours": 1.0,
+      "pinnacle_at_save": 1.0
+    },
+    "moneyline": {
+      "home_prob": 0.49,
+      "home_won": true
+    },
+    "result": {
+      "margin": 25,
+      "total": 153
+    }
+  },
+  "E2026-R15-HTA-MIL": {
+    "close": {
+      "at": "2026-12-03T18:42:43Z",
+      "away": 1.88,
+      "home": 1.98,
+      "line": -5.0,
+      "minutes_before": 2,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 83,
+      "home": 74
+    },
+    "format": 2,
+    "line": {
+      "close": -5.0,
+      "nearer_close": false,
+      "nearer_result": false,
+      "ours": -6.0,
+      "pinnacle_at_save": -5.5
+    },
+    "moneyline": {
+      "home_prob": 0.7042,
+      "home_won": false
+    },
+    "pick": {
+      "close_line": -5.0,
+      "close_reached": false,
+      "clv": -0.5,
+      "outcome": "L",
+      "units": -1.0
+    },
+    "result": {
+      "margin": -9,
+      "total": 157
+    },
+    "total_close": {
+      "at": "2026-12-03T18:42:43Z",
+      "line": 171.5
+    },
+    "total_pick": {
+      "close_line": 171.5,
+      "close_reached": false,
+      "clv": -0.5,
+      "outcome": "L",
+      "units": -1.0
+    }
+  },
+  "E2026-R15-IST-PAM": {
+    "close": {
+      "at": "2026-12-03T17:17:27Z",
+      "away": 1.935,
+      "home": 1.909,
+      "line": 3.0,
+      "minutes_before": 13,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 79,
+      "home": 78
+    },
+    "format": 2,
+    "line": {
+      "close": 3.0,
+      "nearer_close": true,
+      "nearer_result": false,
+      "ours": 3.0,
+      "pinnacle_at_save": 2.0
+    },
+    "moneyline": {
+      "home_prob": 0.4085,
+      "home_won": false
+    },
+    "result": {
+      "margin": -1,
+      "total": 157
+    },
+    "total_close": {
+      "at": "2026-12-03T17:17:27Z",
+      "line": 179.0
+    },
+    "total_pick": {
+      "close_line": 179.0,
+      "close_reached": true,
+      "clv": 0.5,
+      "outcome": "W",
+      "units": 0.917
+    }
+  },
+  "E2026-R15-MAD-BAR": {
+    "close": {
+      "at": "2026-12-03T19:36:12Z",
+      "away": 1.917,
+      "home": 1.935,
+      "line": -8.5,
+      "minutes_before": 9,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 77,
+      "home": 89
+    },
+    "format": 2,
+    "line": {
+      "close": -8.5,
+      "nearer_close": false,
+      "nearer_result": false,
+      "ours": -6.0,
+      "pinnacle_at_save": -9.0
+    },
+    "moneyline": {
+      "home_prob": 0.6954,
+      "home_won": true
+    },
+    "pick": {
+      "close_line": 8.5,
+      "close_reached": true,
+      "clv": 0.5,
+      "outcome": "L",
+      "units": -1.0
+    },
+    "result": {
+      "margin": 12,
+      "total": 166
+    },
+    "total_close": {
+      "at": "2026-12-03T19:36:12Z",
+      "line": 180.0
+    },
+    "total_pick": {
+      "close_line": 180.0,
+      "close_reached": true,
+      "clv": 2.5,
+      "outcome": "W",
+      "units": 0.926
+    }
+  },
+  "E2026-R15-MUN-PRS": {
+    "close": {
+      "at": "2026-12-03T18:58:42Z",
+      "away": 1.917,
+      "home": 1.935,
+      "line": 1.5,
+      "minutes_before": 1,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 87,
+      "home": 77
+    },
+    "format": 2,
+    "line": {
+      "close": 1.5,
+      "nearer_close": false,
+      "nearer_result": false,
+      "ours": -2.0,
+      "pinnacle_at_save": -1.0
+    },
+    "moneyline": {
+      "home_prob": 0.554,
+      "home_won": false
+    },
+    "result": {
+      "margin": -10,
+      "total": 164
+    },
+    "total_close": {
+      "at": "2026-12-03T18:58:42Z",
+      "line": 187.0
+    },
+    "total_pick": {
+      "close_line": 187.0,
+      "close_reached": false,
+      "clv": -0.5,
+      "outcome": "W",
+      "units": 0.909
+    }
+  },
+  "E2026-R15-ULK-RED": {
+    "close": {
+      "at": "2026-12-03T17:36:12Z",
+      "away": 1.935,
+      "home": 1.917,
+      "line": -6.5,
+      "minutes_before": 9,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 85,
+      "home": 95
+    },
+    "format": 2,
+    "line": {
+      "close": -6.5,
+      "nearer_close": true,
+      "nearer_result": false,
+      "ours": -6.5,
+      "pinnacle_at_save": -7.0
+    },
+    "moneyline": {
+      "home_prob": 0.7158,
+      "home_won": true
+    },
+    "pick": {
+      "close_line": 6.5,
+      "close_reached": true,
+      "clv": 0.5,
+      "outcome": "L",
+      "units": -1.0
+    },
+    "result": {
+      "margin": 10,
+      "total": 180
+    }
+  },
+  "E2026-R15-VIR-PAR": {
+    "close": {
+      "at": "2026-12-03T19:54:57Z",
+      "away": 1.952,
+      "home": 1.901,
+      "line": -3.0,
+      "minutes_before": 5,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 89,
+      "home": 83
+    },
+    "format": 2,
+    "line": {
+      "close": -3.0,
+      "nearer_close": true,
+      "nearer_result": false,
+      "ours": -3.0,
+      "pinnacle_at_save": -2.0
+    },
+    "moneyline": {
+      "home_prob": 0.5875,
+      "home_won": false
+    },
+    "result": {
+      "margin": -6,
+      "total": 172
+    },
+    "total_close": {
+      "at": "2026-12-03T19:54:57Z",
+      "line": 167.0
+    },
+    "total_pick": {
+      "close_line": 167.0,
+      "close_reached": false,
+      "clv": 0.0,
+      "outcome": "L",
+      "units": -1.0
+    }
+  }
+}
