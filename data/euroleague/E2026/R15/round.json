@@ -1,0 +1,750 @@
+{
+  "competition": "EuroLeague",
+  "format": 2,
+  "games": [
+    {
+      "away": "PAM",
+      "away_name": "Valencia Basket",
+      "call": {
+        "handicap": {
+          "away": 1.992,
+          "home": 2.008,
+          "line": 3.0,
+          "push_chance": 0.034
+        },
+        "moneyline": {
+          "away": 1.691,
+          "home": 2.448
+        },
+        "total": {
+          "line": 179.0,
+          "over": 2.003,
+          "push_chance": 0.0253,
+          "under": 1.997
+        }
+      },
+      "file": "data/euroleague/E2026/R15/calls/20261203T114630Z.json",
+      "format": 2,
+      "home": "IST",
+      "home_name": "Anadolu Efes",
+      "id": "E2026-R15-IST-PAM",
+      "kind": "view",
+      "market": {
+        "at": "2026-12-03T11:14:56Z",
+        "handicap": {
+          "at": "2026-12-03T11:14:56Z",
+          "away": 1.935,
+          "home": 1.909,
+          "line": 2.0,
+          "source": "Pinnacle"
+        },
+        "moneyline": {
+          "at": "2026-12-03T11:14:56Z",
+          "away": 1.794,
+          "home": 2.08,
+          "source": "Pinnacle"
+        },
+        "total": {
+          "at": "2026-12-03T11:14:56Z",
+          "line": 179.5,
+          "over": 1.935,
+          "source": "Pinnacle",
+          "under": 1.917
+        }
+      },
+      "pinnacle": {
+        "at": "2026-12-03T11:14:56Z",
+        "away": 1.935,
+        "home": 1.909,
+        "line": 2.0
+      },
+      "pinnacle_total": {
+        "at": "2026-12-03T11:14:56Z",
+        "line": 179.5,
+        "over": 1.935,
+        "under": 1.917
+      },
+      "published_at": "2026-12-03T11:46:30Z",
+      "saved_at": "2026-12-03T11:20:32Z",
+      "sha256": "45579d8a8953610fc008ef3259083083d8d586844d9a4c4c5b710c6f6a53d3de",
+      "team_news": {
+        "as_of": "2026-12-03T11:00:00Z",
+        "players": [
+          {
+            "club": "IST",
+            "player": "Isaia Cordinier",
+            "status": "out"
+          },
+          {
+            "club": "IST",
+            "player": "Mike James",
+            "status": "out"
+          },
+          {
+            "club": "IST",
+            "player": "Bruno Fernando",
+            "status": "doubtful"
+          },
+          {
+            "club": "PAM",
+            "player": "Lucas Mari",
+            "status": "out"
+          },
+          {
+            "club": "PAM",
+            "player": "Nate Reuvers",
+            "status": "out"
+          },
+          {
+            "club": "PAM",
+            "player": "Jasiel Rivero",
+            "status": "doubtful"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-03T17:30:00Z",
+      "total_kind": "pick",
+      "total_pick": {
+        "expected_close": 179.0,
+        "line": 179.5,
+        "odds": 1.917,
+        "side": "under"
+      },
+      "view_line": 2.5
+    },
+    {
+      "away": "RED",
+      "away_name": "Crvena Zvezda",
+      "call": {
+        "handicap": {
+          "away": 2.017,
+          "home": 1.984,
+          "line": -6.5
+        },
+        "moneyline": {
+          "away": 3.517,
+          "home": 1.397
+        },
+        "total": {
+          "line": 162.5,
+          "over": 1.977,
+          "under": 2.023
+        }
+      },
+      "file": "data/euroleague/E2026/R15/calls/20261203T114630Z.json",
+      "format": 2,
+      "home": "ULK",
+      "home_name": "Fenerbahce",
+      "id": "E2026-R15-ULK-RED",
+      "kind": "pick",
+      "market": {
+        "at": "2026-12-03T11:14:56Z",
+        "handicap": {
+          "at": "2026-12-03T11:14:56Z",
+          "away": 1.909,
+          "home": 1.935,
+          "line": -7.0,
+          "source": "Pinnacle"
+        },
+        "moneyline": {
+          "at": "2026-12-03T11:14:56Z",
+          "away": 3.46,
+          "home": 1.334,
+          "source": "Pinnacle"
+        },
+        "total": {
+          "at": "2026-12-03T11:14:56Z",
+          "line": 163.0,
+          "over": 1.952,
+          "source": "Pinnacle",
+          "under": 1.901
+        }
+      },
+      "pick": {
+        "expected_close": 6.5,
+        "line": 7.0,
+        "odds": 1.909,
+        "side": "away",
+        "team": "RED"
+      },
+      "pinnacle": {
+        "at": "2026-12-03T11:14:56Z",
+        "away": 1.909,
+        "home": 1.935,
+        "line": -7.0
+      },
+      "pinnacle_total": {
+        "at": "2026-12-03T11:14:56Z",
+        "line": 163.0,
+        "over": 1.952,
+        "under": 1.901
+      },
+      "published_at": "2026-12-03T11:46:30Z",
+      "saved_at": "2026-12-03T11:40:09Z",
+      "sha256": "45579d8a8953610fc008ef3259083083d8d586844d9a4c4c5b710c6f6a53d3de",
+      "team_news": {
+        "as_of": "2026-12-03T11:00:00Z",
+        "players": [
+          {
+            "club": "ULK",
+            "player": "Braxton Key",
+            "status": "out"
+          },
+          {
+            "club": "ULK",
+            "player": "Nicolo Melli",
+            "status": "out"
+          },
+          {
+            "club": "RED",
+            "player": "Chris Jones",
+            "status": "out"
+          },
+          {
+            "club": "RED",
+            "player": "Nikola Djurisic",
+            "status": "out"
+          },
+          {
+            "club": "RED",
+            "player": "Stefan Miljenovic",
+            "status": "out"
+          },
+          {
+            "club": "RED",
+            "player": "Ebuka Izundu",
+            "status": "doubtful"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-03T17:45:00Z",
+      "total_kind": "level"
+    },
+    {
+      "away": "MIL",
+      "away_name": "Olimpia Milano",
+      "call": {
+        "handicap": {
+          "away": 2.053,
+          "home": 1.95,
+          "line": -6.0,
+          "push_chance": 0.038
+        },
+        "moneyline": {
+          "away": 3.381,
+          "home": 1.42
+        },
+        "total": {
+          "line": 172.5,
+          "over": 1.965,
+          "under": 2.036
+        }
+      },
+      "file": "data/euroleague/E2026/R15/calls/20261203T114630Z.json",
+      "format": 2,
+      "home": "HTA",
+      "home_name": "Hapoel Tel Aviv",
+      "id": "E2026-R15-HTA-MIL",
+      "kind": "pick",
+      "market": {
+        "at": "2026-12-03T11:14:56Z",
+        "handicap": {
+          "at": "2026-12-03T11:14:56Z",
+          "away": 1.909,
+          "home": 1.943,
+          "line": -5.5,
+          "source": "Pinnacle"
+        },
+        "moneyline": {
+          "at": "2026-12-03T11:14:56Z",
+          "away": 2.99,
+          "home": 1.42,
+          "source": "Pinnacle"
+        },
+        "total": {
+          "at": "2026-12-03T11:14:56Z",
+          "line": 172.0,
+          "over": 1.943,
+          "source": "Pinnacle",
+          "under": 1.909
+        }
+      },
+      "pick": {
+        "expected_close": -6.0,
+        "line": -5.5,
+        "odds": 1.943,
+        "side": "home",
+        "team": "HTA"
+      },
+      "pinnacle": {
+        "at": "2026-12-03T11:14:56Z",
+        "away": 1.909,
+        "home": 1.943,
+        "line": -5.5
+      },
+      "pinnacle_total": {
+        "at": "2026-12-03T11:14:56Z",
+        "line": 172.0,
+        "over": 1.943,
+        "under": 1.909
+      },
+      "published_at": "2026-12-03T11:46:30Z",
+      "saved_at": "2026-12-03T11:19:16Z",
+      "sha256": "45579d8a8953610fc008ef3259083083d8d586844d9a4c4c5b710c6f6a53d3de",
+      "team_news": {
+        "as_of": "2026-12-03T11:00:00Z",
+        "players": [
+          {
+            "club": "HTA",
+            "player": "Bruno Caboclo",
+            "status": "doubtful"
+          },
+          {
+            "club": "MIL",
+            "player": "Alec Peters",
+            "status": "out"
+          },
+          {
+            "club": "MIL",
+            "player": "Devin Booker",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-03T18:45:00Z",
+      "total_kind": "pick",
+      "total_pick": {
+        "expected_close": 172.5,
+        "line": 172.0,
+        "odds": 1.943,
+        "side": "over"
+      }
+    },
+    {
+      "away": "PRS",
+      "away_name": "Paris Basketball",
+      "call": {
+        "handicap": {
+          "away": 2.0,
+          "home": 2.0,
+          "line": -2.0,
+          "push_chance": 0.0387
+        },
+        "moneyline": {
+          "away": 2.242,
+          "home": 1.805
+        },
+        "total": {
+          "line": 186.0,
+          "over": 1.991,
+          "push_chance": 0.0254,
+          "under": 2.009
+        }
+      },
+      "file": "data/euroleague/E2026/R15/calls/20261203T114630Z.json",
+      "format": 2,
+      "home": "MUN",
+      "home_name": "Bayern Munich",
+      "id": "E2026-R15-MUN-PRS",
+      "kind": "view",
+      "market": {
+        "at": "2026-12-03T11:14:56Z",
+        "handicap": {
+          "at": "2026-12-03T11:14:56Z",
+          "away": 1.909,
+          "home": 1.943,
+          "line": -1.0,
+          "source": "Pinnacle"
+        },
+        "moneyline": {
+          "at": "2026-12-03T11:14:56Z",
+          "away": 1.943,
+          "home": 1.909,
+          "source": "Pinnacle"
+        },
+        "total": {
+          "at": "2026-12-03T11:14:56Z",
+          "line": 186.5,
+          "over": 1.943,
+          "source": "Pinnacle",
+          "under": 1.909
+        }
+      },
+      "pinnacle": {
+        "at": "2026-12-03T11:14:56Z",
+        "away": 1.909,
+        "home": 1.943,
+        "line": -1.0
+      },
+      "pinnacle_total": {
+        "at": "2026-12-03T11:14:56Z",
+        "line": 186.5,
+        "over": 1.943,
+        "under": 1.909
+      },
+      "published_at": "2026-12-03T11:46:30Z",
+      "saved_at": "2026-12-03T11:32:33Z",
+      "sha256": "45579d8a8953610fc008ef3259083083d8d586844d9a4c4c5b710c6f6a53d3de",
+      "team_news": {
+        "as_of": "2026-12-03T11:00:00Z",
+        "players": [
+          {
+            "club": "MUN",
+            "player": "Justus Hollatz",
+            "status": "doubtful"
+          },
+          {
+            "club": "PRS",
+            "player": "T.J. Warren",
+            "status": "doubtful"
+          },
+          {
+            "club": "PRS",
+            "player": "Terry Tarpey",
+            "status": "doubtful"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-03T19:00:00Z",
+      "total_kind": "pick",
+      "total_pick": {
+        "expected_close": 186.0,
+        "line": 186.5,
+        "odds": 1.909,
+        "side": "under"
+      },
+      "view_line": -1.5
+    },
+    {
+      "away": "BAR",
+      "away_name": "Barcelona",
+      "call": {
+        "handicap": {
+          "away": 2.008,
+          "home": 1.992,
+          "line": -6.0,
+          "push_chance": 0.0372
+        },
+        "moneyline": {
+          "away": 3.283,
+          "home": 1.438
+        },
+        "total": {
+          "line": 180.0,
+          "over": 2.002,
+          "push_chance": 0.0245,
+          "under": 1.998
+        }
+      },
+      "file": "data/euroleague/E2026/R15/calls/20261203T114630Z.json",
+      "format": 2,
+      "home": "MAD",
+      "home_name": "Real Madrid",
+      "id": "E2026-R15-MAD-BAR",
+      "kind": "pick",
+      "market": {
+        "at": "2026-12-03T11:14:56Z",
+        "handicap": {
+          "at": "2026-12-03T11:14:56Z",
+          "away": 1.935,
+          "home": 1.917,
+          "line": -9.0,
+          "source": "Pinnacle"
+        },
+        "moneyline": {
+          "at": "2026-12-03T11:14:56Z",
+          "away": 4.48,
+          "home": 1.226,
+          "source": "Pinnacle"
+        },
+        "total": {
+          "at": "2026-12-03T11:14:56Z",
+          "line": 182.5,
+          "over": 1.926,
+          "source": "Pinnacle",
+          "under": 1.926
+        }
+      },
+      "pick": {
+        "expected_close": 8.5,
+        "line": 9.0,
+        "odds": 1.935,
+        "side": "away",
+        "team": "BAR"
+      },
+      "pinnacle": {
+        "at": "2026-12-03T11:14:56Z",
+        "away": 1.935,
+        "home": 1.917,
+        "line": -9.0
+      },
+      "pinnacle_total": {
+        "at": "2026-12-03T11:14:56Z",
+        "line": 182.5,
+        "over": 1.926,
+        "under": 1.926
+      },
+      "published_at": "2026-12-03T11:46:30Z",
+      "saved_at": "2026-12-03T11:26:04Z",
+      "sha256": "45579d8a8953610fc008ef3259083083d8d586844d9a4c4c5b710c6f6a53d3de",
+      "team_news": {
+        "as_of": "2026-12-03T11:00:00Z",
+        "players": [
+          {
+            "club": "MAD",
+            "player": "Alberto Abalde",
+            "status": "out"
+          },
+          {
+            "club": "MAD",
+            "player": "Gabriel Deck",
+            "status": "out"
+          },
+          {
+            "club": "MAD",
+            "player": "Mikael Jantunen",
+            "status": "out"
+          },
+          {
+            "club": "MAD",
+            "player": "Theo Maledon",
+            "status": "out"
+          },
+          {
+            "club": "MAD",
+            "player": "Usman Garuba",
+            "status": "out"
+          },
+          {
+            "club": "MAD",
+            "player": "Max Shulga",
+            "status": "doubtful"
+          },
+          {
+            "club": "BAR",
+            "player": "Josh Nebo",
+            "status": "out"
+          },
+          {
+            "club": "BAR",
+            "player": "Kevin Punter",
+            "status": "out"
+          },
+          {
+            "club": "BAR",
+            "player": "Yoan Makoundou",
+            "status": "out"
+          },
+          {
+            "club": "BAR",
+            "player": "Tosan Evbuomwan",
+            "status": "doubtful"
+          },
+          {
+            "club": "BAR",
+            "player": "Umoja Gibson",
+            "status": "doubtful"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-03T19:45:00Z",
+      "total_kind": "pick",
+      "total_pick": {
+        "expected_close": 182.0,
+        "line": 182.5,
+        "odds": 1.926,
+        "side": "under"
+      }
+    },
+    {
+      "away": "TEL",
+      "away_name": "Maccabi Tel Aviv",
+      "call": {
+        "handicap": {
+          "away": 2.027,
+          "home": 1.974,
+          "line": 1.0,
+          "push_chance": 0.0331
+        },
+        "moneyline": {
+          "away": 1.96,
+          "home": 2.041
+        },
+        "total": {
+          "line": 175.0,
+          "over": 1.979,
+          "push_chance": 0.0238,
+          "under": 2.021
+        }
+      },
+      "file": "data/euroleague/E2026/R15/calls/20261203T114630Z.json",
+      "format": 2,
+      "home": "BAS",
+      "home_name": "Baskonia",
+      "id": "E2026-R15-BAS-TEL",
+      "kind": "level",
+      "market": {
+        "at": "2026-12-03T11:14:56Z",
+        "handicap": {
+          "at": "2026-12-03T11:14:56Z",
+          "away": 1.952,
+          "home": 1.901,
+          "line": 1.0,
+          "source": "Pinnacle"
+        },
+        "moneyline": {
+          "at": "2026-12-03T11:14:56Z",
+          "away": 1.909,
+          "home": 1.943,
+          "source": "Pinnacle"
+        },
+        "total": {
+          "at": "2026-12-03T11:14:56Z",
+          "line": 174.5,
+          "over": 1.917,
+          "source": "Pinnacle",
+          "under": 1.935
+        }
+      },
+      "pinnacle": {
+        "at": "2026-12-03T11:14:56Z",
+        "away": 1.952,
+        "home": 1.901,
+        "line": 1.0
+      },
+      "pinnacle_total": {
+        "at": "2026-12-03T11:14:56Z",
+        "line": 174.5,
+        "over": 1.917,
+        "under": 1.935
+      },
+      "published_at": "2026-12-03T11:46:30Z",
+      "saved_at": "2026-12-03T11:40:34Z",
+      "sha256": "45579d8a8953610fc008ef3259083083d8d586844d9a4c4c5b710c6f6a53d3de",
+      "team_news": {
+        "as_of": "2026-12-03T11:00:00Z",
+        "players": [
+          {
+            "club": "BAS",
+            "player": "Kenneth Faried",
+            "status": "out"
+          },
+          {
+            "club": "BAS",
+            "player": "Rodions Kurucs",
+            "status": "out"
+          },
+          {
+            "club": "BAS",
+            "player": "Tadas Sedekerskis",
+            "status": "out"
+          },
+          {
+            "club": "TEL",
+            "player": "Gabriel Lundberg",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-03T20:00:00Z",
+      "total_kind": "view",
+      "total_view_line": 175.0
+    },
+    {
+      "away": "PAR",
+      "away_name": "Partizan",
+      "call": {
+        "handicap": {
+          "away": 1.985,
+          "home": 2.015,
+          "line": -3.0,
+          "push_chance": 0.0345
+        },
+        "moneyline": {
+          "away": 2.424,
+          "home": 1.702
+        },
+        "total": {
+          "line": 166.5,
+          "over": 2.002,
+          "under": 1.998
+        }
+      },
+      "file": "data/euroleague/E2026/R15/calls/20261203T114630Z.json",
+      "format": 2,
+      "home": "VIR",
+      "home_name": "Virtus Bologna",
+      "id": "E2026-R15-VIR-PAR",
+      "kind": "level",
+      "market": {
+        "at": "2026-12-03T11:14:56Z",
+        "handicap": {
+          "at": "2026-12-03T11:14:56Z",
+          "away": 1.943,
+          "home": 1.909,
+          "line": -2.0,
+          "source": "Pinnacle"
+        },
+        "moneyline": {
+          "at": "2026-12-03T11:14:56Z",
+          "away": 2.14,
+          "home": 1.752,
+          "source": "Pinnacle"
+        },
+        "total": {
+          "at": "2026-12-03T11:14:56Z",
+          "line": 167.0,
+          "over": 1.943,
+          "source": "Pinnacle",
+          "under": 1.909
+        }
+      },
+      "pinnacle": {
+        "at": "2026-12-03T11:14:56Z",
+        "away": 1.943,
+        "home": 1.909,
+        "line": -2.0
+      },
+      "pinnacle_total": {
+        "at": "2026-12-03T11:14:56Z",
+        "line": 167.0,
+        "over": 1.943,
+        "under": 1.909
+      },
+      "published_at": "2026-12-03T11:46:30Z",
+      "saved_at": "2026-12-03T11:29:11Z",
+      "sha256": "45579d8a8953610fc008ef3259083083d8d586844d9a4c4c5b710c6f6a53d3de",
+      "team_news": {
+        "as_of": "2026-12-03T11:00:00Z",
+        "players": [
+          {
+            "club": "VIR",
+            "player": "Bobi Klintman",
+            "status": "out"
+          },
+          {
+            "club": "VIR",
+            "player": "Davide Casarin",
+            "status": "out"
+          },
+          {
+            "club": "PAR",
+            "player": "Lamar Stevens",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-03T20:00:00Z",
+      "total_kind": "pick",
+      "total_pick": {
+        "expected_close": 166.5,
+        "line": 167.0,
+        "odds": 1.909,
+        "side": "under"
+      }
+    }
+  ],
+  "note": "Each game's call is locked in the file named next to it. Check the file against its SHA-256 and its OpenTimestamps proof (.ots); see data/ledger.csv.",
+  "round": 15,
+  "season": "E2026"
+}
