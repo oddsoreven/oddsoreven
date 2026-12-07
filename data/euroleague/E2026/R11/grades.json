@@ -13,20 +13,8 @@
       "home": 91
     },
     "format": 2,
-    "line": {
-      "close": -2.5,
-      "nearer_close": false,
-      "nearer_result": true,
-      "ours": -2.0,
-      "pinnacle_at_save": -2.5
-    },
-    "moneyline": {
-      "home_prob": 0.559,
-      "home_won": false
-    },
     "pick": {
       "close_line": 2.5,
-      "close_reached": false,
       "clv": 0.0,
       "outcome": "W",
       "units": 0.87
@@ -41,7 +29,6 @@
     },
     "total_pick": {
       "close_line": 178.5,
-      "close_reached": true,
       "clv": 3.0,
       "outcome": "W",
       "units": 0.88
@@ -61,17 +48,6 @@
       "home": 103
     },
     "format": 2,
-    "line": {
-      "close": -6.0,
-      "nearer_close": null,
-      "nearer_result": null,
-      "ours": -5.0,
-      "pinnacle_at_save": -5.0
-    },
-    "moneyline": {
-      "home_prob": 0.6562,
-      "home_won": true
-    },
     "result": {
       "margin": 12,
       "total": 194
@@ -82,7 +58,6 @@
     },
     "total_pick": {
       "close_line": 175.0,
-      "close_reached": false,
       "clv": -2.0,
       "outcome": "L",
       "units": -1.0
@@ -102,20 +77,8 @@
       "home": 105
     },
     "format": 2,
-    "line": {
-      "close": -5.5,
-      "nearer_close": true,
-      "nearer_result": false,
-      "ours": -6.5,
-      "pinnacle_at_save": -7.0
-    },
-    "moneyline": {
-      "home_prob": 0.7179,
-      "home_won": true
-    },
     "pick": {
       "close_line": 5.5,
-      "close_reached": true,
       "clv": 1.5,
       "outcome": "L",
       "units": -1.0
@@ -130,7 +93,6 @@
     },
     "total_pick": {
       "close_line": 177.0,
-      "close_reached": false,
       "clv": -2.0,
       "outcome": "L",
       "units": -1.0
@@ -150,20 +112,8 @@
       "home": 83
     },
     "format": 2,
-    "line": {
-      "close": 2.5,
-      "nearer_close": true,
-      "nearer_result": true,
-      "ours": 2.0,
-      "pinnacle_at_save": 1.5
-    },
-    "moneyline": {
-      "home_prob": 0.4331,
-      "home_won": false
-    },
     "pick": {
       "close_line": -2.5,
-      "close_reached": true,
       "clv": 1.0,
       "outcome": "W",
       "units": 0.9
@@ -187,17 +137,6 @@
       "home": 101
     },
     "format": 2,
-    "line": {
-      "close": -4.0,
-      "nearer_close": false,
-      "nearer_result": true,
-      "ours": -6.0,
-      "pinnacle_at_save": -5.5
-    },
-    "moneyline": {
-      "home_prob": 0.7047,
-      "home_won": true
-    },
     "result": {
       "margin": 29,
       "total": 173
@@ -208,7 +147,6 @@
     },
     "total_pick": {
       "close_line": 166.5,
-      "close_reached": true,
       "clv": 4.0,
       "outcome": "L",
       "units": -1.0
@@ -228,17 +166,6 @@
       "home": 102
     },
     "format": 2,
-    "line": {
-      "close": -8.5,
-      "nearer_close": false,
-      "nearer_result": true,
-      "ours": -10.0,
-      "pinnacle_at_save": -9.5
-    },
-    "moneyline": {
-      "home_prob": 0.811,
-      "home_won": true
-    },
     "result": {
       "margin": 15,
       "total": 189
@@ -258,20 +185,8 @@
       "home": 74
     },
     "format": 2,
-    "line": {
-      "close": -10.0,
-      "nearer_close": false,
-      "nearer_result": true,
-      "ours": -9.5,
-      "pinnacle_at_save": -10.0
-    },
-    "moneyline": {
-      "home_prob": 0.7974,
-      "home_won": false
-    },
     "pick": {
       "close_line": 10.0,
-      "close_reached": false,
       "clv": 0.0,
       "outcome": "W",
       "units": 0.9
@@ -295,17 +210,6 @@
       "home": 80
     },
     "format": 2,
-    "line": {
-      "close": -8.5,
-      "nearer_close": false,
-      "nearer_result": false,
-      "ours": -7.5,
-      "pinnacle_at_save": -8.0
-    },
-    "moneyline": {
-      "home_prob": 0.7468,
-      "home_won": true
-    },
     "result": {
       "margin": 14,
       "total": 146
@@ -325,20 +229,8 @@
       "home": 111
     },
     "format": 2,
-    "line": {
-      "close": 5.5,
-      "nearer_close": null,
-      "nearer_result": true,
-      "ours": 5.0,
-      "pinnacle_at_save": 6.0
-    },
-    "moneyline": {
-      "home_prob": 0.3091,
-      "home_won": true
-    },
     "pick": {
       "close_line": 5.5,
-      "close_reached": false,
       "clv": 0.0,
       "outcome": "W",
       "units": 1.02
@@ -353,7 +245,6 @@
     },
     "total_pick": {
       "close_line": 175.5,
-      "close_reached": false,
       "clv": -2.0,
       "outcome": "L",
       "units": -1.0
@@ -373,17 +264,6 @@
       "home": 80
     },
     "format": 2,
-    "line": {
-      "close": 7.0,
-      "nearer_close": false,
-      "nearer_result": true,
-      "ours": 4.5,
-      "pinnacle_at_save": 5.0
-    },
-    "moneyline": {
-      "home_prob": 0.3484,
-      "home_won": true
-    },
     "result": {
       "margin": 7,
       "total": 153
@@ -394,7 +274,6 @@
     },
     "total_pick": {
       "close_line": 181.5,
-      "close_reached": false,
       "clv": 0.0,
       "outcome": "L",
       "units": -1.0

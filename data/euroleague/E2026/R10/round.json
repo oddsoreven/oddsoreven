@@ -5,63 +5,12 @@
     {
       "away": "PAN",
       "away_name": "Panathinaikos",
-      "call": {
-        "handicap": {
-          "away": 2.008,
-          "home": 1.992,
-          "line": -0.5
-        },
-        "moneyline": {
-          "away": 2.008,
-          "home": 1.992
-        },
-        "total": {
-          "line": 169.0,
-          "over": 2.041,
-          "push_chance": 0.0244,
-          "under": 1.961
-        }
-      },
       "file": "data/euroleague/E2026/R10/calls/20261103T151402Z.json",
       "format": 2,
       "home": "MAD",
       "home_name": "Real Madrid",
       "id": "E2026-R10-MAD-PAN",
-      "kind": "level",
-      "market": {
-        "at": "2026-11-03T15:12:31Z",
-        "handicap": {
-          "away": 1.8,
-          "home": 2.02,
-          "line": -1.5,
-          "source": "European consensus (3 books)"
-        },
-        "moneyline": {
-          "away": 1.88,
-          "home": 1.91,
-          "source": "European consensus (17 books)"
-        },
-        "total": {
-          "line": 168.5,
-          "over": 1.87,
-          "source": "European consensus (6 books)",
-          "under": 1.91
-        }
-      },
-      "pinnacle": {
-        "at": "2026-11-03T15:02:58Z",
-        "away": 1.855,
-        "home": 1.943,
-        "line": -1.0
-      },
-      "pinnacle_total": {
-        "at": "2026-11-03T15:02:58Z",
-        "line": 169.5,
-        "over": 1.893,
-        "under": 1.909
-      },
       "published_at": "2026-11-03T15:14:02Z",
-      "saved_at": "2026-11-03T15:07:50Z",
       "sha256": "50e8105ca553521f5d1f508a0044b16686d9d49aab3d75adfb1331504688c7a6",
       "team_news": {
         "as_of": "2026-11-03T15:03:00Z",
@@ -114,9 +63,7 @@
         ]
       },
       "tip_utc": "2026-11-04T19:45:00Z",
-      "total_kind": "pick",
       "total_pick": {
-        "expected_close": 169.0,
         "line": 169.5,
         "odds": 1.909,
         "side": "under"
@@ -125,69 +72,18 @@
         {
           "away": "PAN",
           "away_name": "Panathinaikos",
-          "call": {
-            "handicap": {
-              "away": 1.912,
-              "home": 2.096,
-              "line": 1.5
-            },
-            "moneyline": {
-              "away": 1.798,
-              "home": 2.254
-            },
-            "total": {
-              "line": 171.5,
-              "over": 2.066,
-              "under": 1.938
-            }
-          },
-          "change": "Real Madrid -0.5 -> +1.5, total 169.0 -> 171.5, Real Madrid win 50% -> 44%",
           "file": "data/euroleague/E2026/R10/calls/20261104T143419Z_update.json",
           "home": "MAD",
           "home_name": "Real Madrid",
           "id": "E2026-R10-MAD-PAN",
-          "kind": "pick",
-          "market": {
-            "at": "2026-11-04T14:34:19Z",
-            "handicap": {
-              "away": 2.02,
-              "home": 1.87,
-              "line": 2.5,
-              "source": "Pinnacle"
-            },
-            "moneyline": {
-              "away": 1.79,
-              "home": 2.12,
-              "source": "Pinnacle"
-            },
-            "total": {
-              "line": 172.0,
-              "over": 1.94,
-              "source": "Pinnacle",
-              "under": 1.94
-            }
-          },
           "pick": {
-            "expected_close": 2.0,
             "late": true,
             "line": 2.5,
             "odds": 1.87,
             "side": "home",
             "team": "MAD"
           },
-          "pinnacle": {
-            "at": "2026-11-04T14:22:12Z",
-            "away": 1.943,
-            "home": 1.935,
-            "line": 2.0
-          },
           "published_at": "2026-11-04T14:34:19Z",
-          "reason": {
-            "en": "Line moved to Real Madrid +2",
-            "es": "Línea movida a Real Madrid +2",
-            "it": "Linea mossa a Real Madrid +2"
-          },
-          "saved_at": "2026-11-04T14:23:49.148Z",
           "sha256": "df61ebf6c4d6aa7a3c28bbfed8bfdbce8b4a18c03fca846c97da1c8179186ce3",
           "team_news": {
             "as_of": "2026-11-04T07:02:00Z",
@@ -247,71 +143,18 @@
     {
       "away": "PRS",
       "away_name": "Paris Basketball",
-      "call": {
-        "handicap": {
-          "away": 2.083,
-          "home": 1.923,
-          "line": -5.0,
-          "push_chance": 0.0378
-        },
-        "moneyline": {
-          "away": 3.141,
-          "home": 1.467
-        },
-        "total": {
-          "line": 178.0,
-          "over": 2.024,
-          "push_chance": 0.024,
-          "under": 1.977
-        }
-      },
       "file": "data/euroleague/E2026/R10/calls/20261104T150730Z.json",
       "format": 2,
       "home": "IST",
       "home_name": "Anadolu Efes",
       "id": "E2026-R10-IST-PRS",
-      "kind": "pick",
-      "market": {
-        "at": "2026-11-04T15:07:02Z",
-        "handicap": {
-          "away": 1.93,
-          "home": 1.88,
-          "line": -5.5,
-          "source": "Pinnacle"
-        },
-        "moneyline": {
-          "away": 3.07,
-          "home": 1.38,
-          "source": "Pinnacle"
-        },
-        "total": {
-          "line": 178.5,
-          "over": 1.89,
-          "source": "Pinnacle",
-          "under": 1.91
-        }
-      },
       "pick": {
-        "expected_close": 5.0,
         "line": 5.5,
         "odds": 1.93,
         "side": "away",
         "team": "PRS"
       },
-      "pinnacle": {
-        "at": "2026-11-04T14:42:12Z",
-        "away": 1.926,
-        "home": 1.877,
-        "line": -5.5
-      },
-      "pinnacle_total": {
-        "at": "2026-11-04T14:42:12Z",
-        "line": 178.5,
-        "over": 1.893,
-        "under": 1.909
-      },
       "published_at": "2026-11-04T15:07:30Z",
-      "saved_at": "2026-11-04T14:47:39Z",
       "sha256": "f529901e401ff312ece50cdf05ba0252356c268ca4a1b6901cfdd6c87502cd34",
       "team_news": {
         "as_of": "2026-11-04T07:02:00Z",
@@ -349,9 +192,7 @@
         ]
       },
       "tip_utc": "2026-11-05T17:15:00Z",
-      "total_kind": "pick",
       "total_pick": {
-        "expected_close": 178.0,
         "line": 178.5,
         "odds": 1.91,
         "side": "under"
@@ -360,70 +201,18 @@
     {
       "away": "BAS",
       "away_name": "Baskonia",
-      "call": {
-        "handicap": {
-          "away": 2.035,
-          "home": 1.966,
-          "line": -13.0,
-          "push_chance": 0.0344
-        },
-        "moneyline": {
-          "away": 7.874,
-          "home": 1.145
-        },
-        "total": {
-          "line": 168.5,
-          "over": 2.006,
-          "under": 1.994
-        }
-      },
       "file": "data/euroleague/E2026/R10/calls/20261104T150730Z.json",
       "format": 2,
       "home": "ULK",
       "home_name": "Fenerbahce",
       "id": "E2026-R10-ULK-BAS",
-      "kind": "pick",
-      "market": {
-        "at": "2026-11-04T15:07:02Z",
-        "handicap": {
-          "away": 1.96,
-          "home": 1.84,
-          "line": -13.5,
-          "source": "Pinnacle"
-        },
-        "moneyline": {
-          "away": 7.64,
-          "home": 1.09,
-          "source": "Pinnacle"
-        },
-        "total": {
-          "line": 169.0,
-          "over": 1.89,
-          "source": "Pinnacle",
-          "under": 1.91
-        }
-      },
       "pick": {
-        "expected_close": 13.0,
         "line": 13.5,
         "odds": 1.96,
         "side": "away",
         "team": "BAS"
       },
-      "pinnacle": {
-        "at": "2026-11-04T14:42:12Z",
-        "away": 1.917,
-        "home": 1.885,
-        "line": -13.5
-      },
-      "pinnacle_total": {
-        "at": "2026-11-04T14:42:12Z",
-        "line": 169.0,
-        "over": 1.901,
-        "under": 1.901
-      },
       "published_at": "2026-11-04T15:07:30Z",
-      "saved_at": "2026-11-04T14:51:52Z",
       "sha256": "f529901e401ff312ece50cdf05ba0252356c268ca4a1b6901cfdd6c87502cd34",
       "team_news": {
         "as_of": "2026-11-04T07:02:00Z",
@@ -441,9 +230,7 @@
         ]
       },
       "tip_utc": "2026-11-05T18:00:00Z",
-      "total_kind": "pick",
       "total_pick": {
-        "expected_close": 168.5,
         "line": 169.0,
         "odds": 1.91,
         "side": "under"
@@ -452,64 +239,12 @@
     {
       "away": "BAR",
       "away_name": "Barcelona",
-      "call": {
-        "handicap": {
-          "away": 2.018,
-          "home": 1.982,
-          "line": -4.0,
-          "push_chance": 0.0373
-        },
-        "moneyline": {
-          "away": 2.711,
-          "home": 1.585
-        },
-        "total": {
-          "line": 179.0,
-          "over": 1.983,
-          "push_chance": 0.0248,
-          "under": 2.018
-        }
-      },
       "file": "data/euroleague/E2026/R10/calls/20261104T150730Z.json",
       "format": 2,
       "home": "HTA",
       "home_name": "Hapoel Tel Aviv",
       "id": "E2026-R10-HTA-BAR",
-      "kind": "view",
-      "market": {
-        "at": "2026-11-04T15:07:02Z",
-        "handicap": {
-          "away": 1.93,
-          "home": 1.87,
-          "line": -4.0,
-          "source": "Pinnacle"
-        },
-        "moneyline": {
-          "away": 2.58,
-          "home": 1.51,
-          "source": "Pinnacle"
-        },
-        "total": {
-          "line": 179.5,
-          "over": 1.9,
-          "source": "Pinnacle",
-          "under": 1.9
-        }
-      },
-      "pinnacle": {
-        "at": "2026-11-04T14:42:12Z",
-        "away": 1.935,
-        "home": 1.87,
-        "line": -4.0
-      },
-      "pinnacle_total": {
-        "at": "2026-11-04T14:42:12Z",
-        "line": 179.5,
-        "over": 1.901,
-        "under": 1.901
-      },
       "published_at": "2026-11-04T15:07:30Z",
-      "saved_at": "2026-11-04T14:55:23Z",
       "sha256": "f529901e401ff312ece50cdf05ba0252356c268ca4a1b6901cfdd6c87502cd34",
       "team_news": {
         "as_of": "2026-11-04T07:02:00Z",
@@ -541,71 +276,17 @@
           }
         ]
       },
-      "tip_utc": "2026-11-05T18:45:00Z",
-      "total_kind": "level",
-      "view_line": -3.5
+      "tip_utc": "2026-11-05T18:45:00Z"
     },
     {
       "away": "MUN",
       "away_name": "Bayern Munich",
-      "call": {
-        "handicap": {
-          "away": 1.98,
-          "home": 2.02,
-          "line": -3.0,
-          "push_chance": 0.0327
-        },
-        "moneyline": {
-          "away": 2.422,
-          "home": 1.703
-        },
-        "total": {
-          "line": 176.0,
-          "over": 2.015,
-          "push_chance": 0.0253,
-          "under": 1.986
-        }
-      },
       "file": "data/euroleague/E2026/R10/calls/20261104T150730Z.json",
       "format": 2,
       "home": "ASV",
       "home_name": "ASVEL",
       "id": "E2026-R10-ASV-MUN",
-      "kind": "level",
-      "market": {
-        "at": "2026-11-04T15:07:02Z",
-        "handicap": {
-          "away": 1.9,
-          "home": 1.9,
-          "line": -2.5,
-          "source": "Pinnacle"
-        },
-        "moneyline": {
-          "away": 2.15,
-          "home": 1.7,
-          "source": "Pinnacle"
-        },
-        "total": {
-          "line": 176.5,
-          "over": 1.9,
-          "source": "Pinnacle",
-          "under": 1.9
-        }
-      },
-      "pinnacle": {
-        "at": "2026-11-04T14:42:12Z",
-        "away": 1.901,
-        "home": 1.901,
-        "line": -2.5
-      },
-      "pinnacle_total": {
-        "at": "2026-11-04T14:42:12Z",
-        "line": 176.5,
-        "over": 1.901,
-        "under": 1.901
-      },
       "published_at": "2026-11-04T15:07:30Z",
-      "saved_at": "2026-11-04T14:59:54Z",
       "sha256": "f529901e401ff312ece50cdf05ba0252356c268ca4a1b6901cfdd6c87502cd34",
       "team_news": {
         "as_of": "2026-11-04T07:02:00Z",
@@ -622,77 +303,23 @@
           }
         ]
       },
-      "tip_utc": "2026-11-05T19:00:00Z",
-      "total_kind": "view",
-      "total_view_line": 176.0
+      "tip_utc": "2026-11-05T19:00:00Z"
     },
     {
       "away": "PAM",
       "away_name": "Valencia Basket",
-      "call": {
-        "handicap": {
-          "away": 1.939,
-          "home": 2.064,
-          "line": 2.5
-        },
-        "moneyline": {
-          "away": 1.702,
-          "home": 2.425
-        },
-        "total": {
-          "line": 179.0,
-          "over": 2.031,
-          "push_chance": 0.0237,
-          "under": 1.97
-        }
-      },
       "file": "data/euroleague/E2026/R10/calls/20261104T151107Z.json",
       "format": 2,
       "home": "MIL",
       "home_name": "Olimpia Milano",
       "id": "E2026-R10-MIL-PAM",
-      "kind": "pick",
-      "market": {
-        "at": "2026-11-04T15:07:02Z",
-        "handicap": {
-          "away": 1.9,
-          "home": 1.9,
-          "line": 2.0,
-          "source": "Pinnacle"
-        },
-        "moneyline": {
-          "away": 1.76,
-          "home": 2.07,
-          "source": "Pinnacle"
-        },
-        "total": {
-          "line": 178.5,
-          "over": 1.87,
-          "source": "Pinnacle",
-          "under": 1.93
-        }
-      },
       "pick": {
-        "expected_close": -2.5,
         "line": -2.0,
         "odds": 1.9,
         "side": "away",
         "team": "PAM"
       },
-      "pinnacle": {
-        "at": "2026-11-04T15:07:02Z",
-        "away": 1.9,
-        "home": 1.9,
-        "line": 2.0
-      },
-      "pinnacle_total": {
-        "at": "2026-11-04T15:07:02Z",
-        "line": 178.5,
-        "over": 1.87,
-        "under": 1.93
-      },
       "published_at": "2026-11-04T15:11:07Z",
-      "saved_at": "2026-11-04T15:08:56Z",
       "sha256": "fa20261e02444e4b43f6a933d6687c6adf8638aa234a450e510b156762c10da0",
       "team_news": {
         "as_of": "2026-11-04T15:02:00Z",
@@ -720,9 +347,7 @@
         ]
       },
       "tip_utc": "2026-11-05T19:30:00Z",
-      "total_kind": "pick",
       "total_pick": {
-        "expected_close": 179.0,
         "line": 178.5,
         "odds": 1.87,
         "side": "over"
@@ -731,63 +356,12 @@
     {
       "away": "ZAL",
       "away_name": "Zalgiris",
-      "call": {
-        "handicap": {
-          "away": 1.964,
-          "home": 2.037,
-          "line": 1.5
-        },
-        "moneyline": {
-          "away": 1.829,
-          "home": 2.206
-        },
-        "total": {
-          "line": 174.0,
-          "over": 2.055,
-          "push_chance": 0.0237,
-          "under": 1.948
-        }
-      },
       "file": "data/euroleague/E2026/R10/calls/20261105T165051Z.json",
       "format": 2,
       "home": "BES",
       "home_name": "Besiktas",
       "id": "E2026-R10-BES-ZAL",
-      "kind": "view",
-      "market": {
-        "at": "2026-11-05T16:50:13Z",
-        "handicap": {
-          "away": 1.89,
-          "home": 1.91,
-          "line": 1.5,
-          "source": "Pinnacle"
-        },
-        "moneyline": {
-          "away": 1.81,
-          "home": 2.0,
-          "source": "Pinnacle"
-        },
-        "total": {
-          "line": 173.5,
-          "over": 1.91,
-          "source": "Pinnacle",
-          "under": 1.89
-        }
-      },
-      "pinnacle": {
-        "at": "2026-11-05T15:57:02Z",
-        "away": 1.87,
-        "home": 1.935,
-        "line": 1.5
-      },
-      "pinnacle_total": {
-        "at": "2026-11-05T15:57:02Z",
-        "line": 173.5,
-        "over": 1.909,
-        "under": 1.893
-      },
       "published_at": "2026-11-05T16:50:51Z",
-      "saved_at": "2026-11-05T16:11:28Z",
       "sha256": "ba5e6125354af3328243bc1c334480fe1a52e5c1c4c4a5b62c833b92b0092923",
       "team_news": {
         "as_of": "2026-11-05T15:02:00Z",
@@ -824,70 +398,17 @@
           }
         ]
       },
-      "tip_utc": "2026-11-06T17:00:00Z",
-      "total_kind": "level",
-      "view_line": 1.0
+      "tip_utc": "2026-11-06T17:00:00Z"
     },
     {
       "away": "RED",
       "away_name": "Crvena Zvezda",
-      "call": {
-        "handicap": {
-          "away": 2.033,
-          "home": 1.969,
-          "line": -6.5
-        },
-        "moneyline": {
-          "away": 3.592,
-          "home": 1.386
-        },
-        "total": {
-          "line": 167.0,
-          "over": 2.028,
-          "push_chance": 0.0247,
-          "under": 1.972
-        }
-      },
       "file": "data/euroleague/E2026/R10/calls/20261105T165051Z.json",
       "format": 2,
       "home": "OLY",
       "home_name": "Olympiacos",
       "id": "E2026-R10-OLY-RED",
-      "kind": "level",
-      "market": {
-        "at": "2026-11-05T16:50:13Z",
-        "handicap": {
-          "away": 1.86,
-          "home": 1.94,
-          "line": -6.0,
-          "source": "Pinnacle"
-        },
-        "moneyline": {
-          "away": 2.89,
-          "home": 1.42,
-          "source": "Pinnacle"
-        },
-        "total": {
-          "line": 167.5,
-          "over": 1.88,
-          "source": "Pinnacle",
-          "under": 1.92
-        }
-      },
-      "pinnacle": {
-        "at": "2026-11-05T16:28:17Z",
-        "away": 1.909,
-        "home": 1.893,
-        "line": -6.0
-      },
-      "pinnacle_total": {
-        "at": "2026-11-05T16:28:17Z",
-        "line": 167.5,
-        "over": 1.885,
-        "under": 1.917
-      },
       "published_at": "2026-11-05T16:50:51Z",
-      "saved_at": "2026-11-05T16:30:20Z",
       "sha256": "ba5e6125354af3328243bc1c334480fe1a52e5c1c4c4a5b62c833b92b0092923",
       "team_news": {
         "as_of": "2026-11-05T15:02:00Z",
@@ -925,9 +446,7 @@
         ]
       },
       "tip_utc": "2026-11-06T19:15:00Z",
-      "total_kind": "pick",
       "total_pick": {
-        "expected_close": 167.0,
         "line": 167.5,
         "odds": 1.92,
         "side": "under"
@@ -936,70 +455,18 @@
     {
       "away": "DUB",
       "away_name": "Dubai Basketball",
-      "call": {
-        "handicap": {
-          "away": 2.431,
-          "home": 1.699,
-          "line": 2.5,
-          "rebuilt_at_publish": true
-        },
-        "moneyline": {
-          "away": 1.652,
-          "home": 2.534
-        },
-        "total": {
-          "line": 175.5,
-          "over": 1.983,
-          "under": 2.018
-        }
-      },
       "file": "data/euroleague/E2026/R10/calls/20261105T165051Z.json",
       "format": 2,
       "home": "VIR",
       "home_name": "Virtus Bologna",
       "id": "E2026-R10-VIR-DUB",
-      "kind": "pick",
-      "market": {
-        "at": "2026-11-05T16:50:13Z",
-        "handicap": {
-          "away": 1.82,
-          "home": 1.99,
-          "line": 3.0,
-          "source": "Pinnacle"
-        },
-        "moneyline": {
-          "away": 1.55,
-          "home": 2.45,
-          "source": "Pinnacle"
-        },
-        "total": {
-          "line": 175.0,
-          "over": 1.88,
-          "source": "Pinnacle",
-          "under": 1.93
-        }
-      },
       "pick": {
-        "expected_close": 2.5,
         "line": 3.0,
         "odds": 1.99,
         "side": "home",
         "team": "VIR"
       },
-      "pinnacle": {
-        "at": "2026-11-05T16:34:32Z",
-        "away": 1.893,
-        "home": 1.901,
-        "line": 3.5
-      },
-      "pinnacle_total": {
-        "at": "2026-11-05T16:34:32Z",
-        "line": 175.0,
-        "over": 1.877,
-        "under": 1.926
-      },
       "published_at": "2026-11-05T16:50:51Z",
-      "saved_at": "2026-11-05T16:35:34Z",
       "sha256": "ba5e6125354af3328243bc1c334480fe1a52e5c1c4c4a5b62c833b92b0092923",
       "team_news": {
         "as_of": "2026-11-05T15:02:00Z",
@@ -1021,71 +488,17 @@
           }
         ]
       },
-      "tip_utc": "2026-11-06T19:30:00Z",
-      "total_kind": "view",
-      "total_view_line": 175.5
+      "tip_utc": "2026-11-06T19:30:00Z"
     },
     {
       "away": "TEL",
       "away_name": "Maccabi Tel Aviv",
-      "call": {
-        "handicap": {
-          "away": 2.049,
-          "home": 1.954,
-          "line": -5.0,
-          "push_chance": 0.0368
-        },
-        "moneyline": {
-          "away": 3.016,
-          "home": 1.496
-        },
-        "total": {
-          "line": 171.0,
-          "over": 2.002,
-          "push_chance": 0.0258,
-          "under": 1.998
-        }
-      },
       "file": "data/euroleague/E2026/R10/calls/20261105T165051Z.json",
       "format": 2,
       "home": "PAR",
       "home_name": "Partizan",
       "id": "E2026-R10-PAR-TEL",
-      "kind": "view",
-      "market": {
-        "at": "2026-11-05T16:50:13Z",
-        "handicap": {
-          "away": 1.9,
-          "home": 1.9,
-          "line": -4.5,
-          "source": "Pinnacle"
-        },
-        "moneyline": {
-          "away": 2.55,
-          "home": 1.52,
-          "source": "Pinnacle"
-        },
-        "total": {
-          "line": 171.5,
-          "over": 1.88,
-          "source": "Pinnacle",
-          "under": 1.93
-        }
-      },
-      "pinnacle": {
-        "at": "2026-11-05T16:47:02Z",
-        "away": 1.901,
-        "home": 1.901,
-        "line": -4.5
-      },
-      "pinnacle_total": {
-        "at": "2026-11-05T16:47:02Z",
-        "line": 171.5,
-        "over": 1.877,
-        "under": 1.926
-      },
       "published_at": "2026-11-05T16:50:51Z",
-      "saved_at": "2026-11-05T16:47:58Z",
       "sha256": "ba5e6125354af3328243bc1c334480fe1a52e5c1c4c4a5b62c833b92b0092923",
       "team_news": {
         "as_of": "2026-11-05T15:02:00Z",
@@ -1118,17 +531,14 @@
         ]
       },
       "tip_utc": "2026-11-06T19:45:00Z",
-      "total_kind": "pick",
       "total_pick": {
-        "expected_close": 171.0,
         "line": 171.5,
         "odds": 1.93,
         "side": "under"
-      },
-      "view_line": -5.0
+      }
     }
   ],
-  "note": "Each game's call is locked in the file named next to it. Check the file against its SHA-256 and its OpenTimestamps proof (.ots); see data/ledger.csv.",
+  "note": "Each game's call is locked in the file named next to it. Check the file against its SHA-256 and its OpenTimestamps proof (.ots); see data/ledger.csv. This summary lists the picks; the locked files are the record.",
   "round": 10,
   "season": "E2026"
 }
