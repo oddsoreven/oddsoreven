@@ -1,0 +1,249 @@
+{
+  "competition": "EuroLeague",
+  "format": 2,
+  "games": [
+    {
+      "away": "IST",
+      "away_name": "Anadolu Efes",
+      "home": "ULK",
+      "home_name": "Fenerbahce",
+      "id": "E2026-R16-ULK-IST",
+      "team_news": {
+        "as_of": "2026-12-09T17:28:00Z",
+        "players": [
+          {
+            "club": "ULK",
+            "player": "Braxton Key",
+            "status": "out"
+          },
+          {
+            "club": "ULK",
+            "player": "Nicolo Melli",
+            "status": "out"
+          },
+          {
+            "club": "ULK",
+            "player": "Trent Forrest",
+            "status": "doubtful"
+          },
+          {
+            "club": "IST",
+            "player": "Isaia Cordinier",
+            "status": "out"
+          },
+          {
+            "club": "IST",
+            "player": "Mike James",
+            "status": "out"
+          },
+          {
+            "club": "IST",
+            "player": "Ercan Osmani",
+            "status": "doubtful"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-10T17:45:00Z"
+    },
+    {
+      "away": "BAS",
+      "away_name": "Baskonia",
+      "home": "ZAL",
+      "home_name": "Zalgiris",
+      "id": "E2026-R16-ZAL-BAS",
+      "team_news": {
+        "as_of": "2026-12-09T17:28:00Z",
+        "players": [
+          {
+            "club": "ZAL",
+            "player": "Dovydas Giedraitis",
+            "status": "out"
+          },
+          {
+            "club": "ZAL",
+            "player": "Nigel Williams-Goss",
+            "status": "doubtful"
+          },
+          {
+            "club": "BAS",
+            "player": "Kenneth Faried",
+            "status": "out"
+          },
+          {
+            "club": "BAS",
+            "player": "Rodions Kurucs",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-10T18:00:00Z"
+    },
+    {
+      "away": "ASV",
+      "away_name": "ASVEL",
+      "home": "HTA",
+      "home_name": "Hapoel Tel Aviv",
+      "id": "E2026-R16-HTA-ASV",
+      "team_news": {
+        "as_of": "2026-12-09T17:28:00Z",
+        "players": [
+          {
+            "club": "HTA",
+            "player": "Bruno Caboclo",
+            "status": "doubtful"
+          },
+          {
+            "club": "ASV",
+            "player": "Juhann Begarin",
+            "status": "out"
+          },
+          {
+            "club": "ASV",
+            "player": "Yves Pons",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-10T18:45:00Z",
+      "total_pick": {
+        "line": 178.0,
+        "odds": 1.935,
+        "side": "over"
+      }
+    },
+    {
+      "away": "MUN",
+      "away_name": "Bayern Munich",
+      "home": "MIL",
+      "home_name": "Olimpia Milano",
+      "id": "E2026-R16-MIL-MUN",
+      "team_news": {
+        "as_of": "2026-12-09T17:28:00Z",
+        "players": [
+          {
+            "club": "MIL",
+            "player": "Devin Booker",
+            "status": "out"
+          },
+          {
+            "club": "MIL",
+            "player": "Alec Peters",
+            "status": "doubtful"
+          },
+          {
+            "club": "MUN",
+            "player": "MarJon Beauchamp",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-10T19:30:00Z"
+    },
+    {
+      "away": "RED",
+      "away_name": "Crvena Zvezda",
+      "home": "PAM",
+      "home_name": "Valencia Basket",
+      "id": "E2026-R16-PAM-RED",
+      "team_news": {
+        "as_of": "2026-12-09T17:28:00Z",
+        "players": [
+          {
+            "club": "PAM",
+            "player": "Nate Reuvers",
+            "status": "out"
+          },
+          {
+            "club": "RED",
+            "player": "David Kramer",
+            "status": "out"
+          },
+          {
+            "club": "RED",
+            "player": "Jared Butler",
+            "status": "out"
+          },
+          {
+            "club": "RED",
+            "player": "Nikola Djurisic",
+            "status": "out"
+          },
+          {
+            "club": "RED",
+            "player": "Stefan Miljenovic",
+            "status": "out"
+          },
+          {
+            "club": "RED",
+            "player": "Chima Moneke",
+            "status": "doubtful"
+          },
+          {
+            "club": "RED",
+            "player": "Nick Weiler-Babb",
+            "status": "doubtful"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-10T19:30:00Z",
+      "total_pick": {
+        "line": 178.5,
+        "odds": 1.943,
+        "side": "under"
+      }
+    },
+    {
+      "away": "MAD",
+      "away_name": "Real Madrid",
+      "home": "PRS",
+      "home_name": "Paris Basketball",
+      "id": "E2026-R16-PRS-MAD",
+      "team_news": {
+        "as_of": "2026-12-09T17:28:00Z",
+        "players": [
+          {
+            "club": "PRS",
+            "player": "Tyson Etienne",
+            "status": "out"
+          },
+          {
+            "club": "PRS",
+            "player": "Maozinha Pereira",
+            "status": "doubtful"
+          },
+          {
+            "club": "MAD",
+            "player": "Alberto Abalde",
+            "status": "out"
+          },
+          {
+            "club": "MAD",
+            "player": "Gabriel Deck",
+            "status": "out"
+          },
+          {
+            "club": "MAD",
+            "player": "Mikael Jantunen",
+            "status": "out"
+          },
+          {
+            "club": "MAD",
+            "player": "Usman Garuba",
+            "status": "out"
+          },
+          {
+            "club": "MAD",
+            "player": "Theo Maledon",
+            "status": "doubtful"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-10T19:45:00Z"
+    }
+  ],
+  "published_at": "2026-12-09T18:06:00Z",
+  "round": 16,
+  "season": "E2026",
+  "stage": "early",
+  "terms": "A pick is the side we take, at the line and odds shown when it was published; its line is from its own side (handicap) or over/under (total). A push on a whole-number line is void. A game with no pick is listed with its team news only. Team news: the OUT, likely out and doubtful players at the time."
+}
