@@ -1,0 +1,185 @@
+{
+  "competition": "EuroLeague",
+  "format": 2,
+  "games": [
+    {
+      "away": "BES",
+      "away_name": "Besiktas",
+      "home": "DUB",
+      "home_name": "Dubai Basketball",
+      "id": "E2026-R16-DUB-BES",
+      "pick": {
+        "line": 8.5,
+        "odds": 1.893,
+        "side": "away",
+        "team": "BES"
+      },
+      "team_news": {
+        "as_of": "2026-12-10T16:42:00Z",
+        "players": [
+          {
+            "club": "DUB",
+            "player": "Davis Bertans",
+            "status": "doubtful"
+          },
+          {
+            "club": "BES",
+            "player": "Wenyen Gabriel",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-11T16:00:00Z",
+      "total_pick": {
+        "line": 172.0,
+        "odds": 1.943,
+        "side": "over"
+      }
+    },
+    {
+      "away": "OLY",
+      "away_name": "Olympiacos",
+      "home": "PAN",
+      "home_name": "Panathinaikos",
+      "id": "E2026-R16-PAN-OLY",
+      "team_news": {
+        "as_of": "2026-12-10T16:42:00Z",
+        "players": [
+          {
+            "club": "PAN",
+            "player": "Eleftherios Mantzoukas",
+            "status": "out"
+          },
+          {
+            "club": "PAN",
+            "player": "Iason Varvaritis",
+            "status": "out"
+          },
+          {
+            "club": "PAN",
+            "player": "Konstantinos Mitoglou",
+            "status": "out"
+          },
+          {
+            "club": "OLY",
+            "player": "Jean Montero",
+            "status": "out"
+          },
+          {
+            "club": "OLY",
+            "player": "Tyler Dorsey",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-11T19:15:00Z",
+      "total_pick": {
+        "line": 164.5,
+        "odds": 1.926,
+        "side": "over"
+      }
+    },
+    {
+      "away": "TEL",
+      "away_name": "Maccabi Tel Aviv",
+      "home": "VIR",
+      "home_name": "Virtus Bologna",
+      "id": "E2026-R16-VIR-TEL",
+      "team_news": {
+        "as_of": "2026-12-10T16:42:00Z",
+        "players": [
+          {
+            "club": "VIR",
+            "player": "Davide Casarin",
+            "status": "out"
+          },
+          {
+            "club": "VIR",
+            "player": "Aliou Diarra",
+            "status": "doubtful"
+          },
+          {
+            "club": "VIR",
+            "player": "Bobi Klintman",
+            "status": "doubtful"
+          },
+          {
+            "club": "VIR",
+            "player": "Marcus Joshua Carr",
+            "status": "doubtful"
+          },
+          {
+            "club": "TEL",
+            "player": "Gabriel Lundberg",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-11T19:30:00Z"
+    },
+    {
+      "away": "BAR",
+      "away_name": "Barcelona",
+      "home": "PAR",
+      "home_name": "Partizan",
+      "id": "E2026-R16-PAR-BAR",
+      "pick": {
+        "line": 6.0,
+        "odds": 1.901,
+        "side": "away",
+        "team": "BAR"
+      },
+      "team_news": {
+        "as_of": "2026-12-10T16:42:00Z",
+        "players": [
+          {
+            "club": "PAR",
+            "player": "Lamar Stevens",
+            "status": "out"
+          },
+          {
+            "club": "PAR",
+            "player": "Luca Vildoza",
+            "status": "out"
+          },
+          {
+            "club": "PAR",
+            "player": "Derek Willis",
+            "status": "doubtful"
+          },
+          {
+            "club": "BAR",
+            "player": "Dario Brizuela",
+            "status": "out"
+          },
+          {
+            "club": "BAR",
+            "player": "Josh Nebo",
+            "status": "out"
+          },
+          {
+            "club": "BAR",
+            "player": "Kevin Punter",
+            "status": "out"
+          },
+          {
+            "club": "BAR",
+            "player": "Yoan Makoundou",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-11T19:45:00Z",
+      "total_pick": {
+        "line": 165.5,
+        "odds": 1.926,
+        "side": "under"
+      }
+    }
+  ],
+  "published_at": "2026-12-10T17:07:08Z",
+  "round": 16,
+  "season": "E2026",
+  "stage": "early",
+  "terms": "A pick is the side we take, at the line and odds shown when it was published; its line is from its own side (handicap) or over/under (total). A push on a whole-number line is void. A game with no pick is listed with its team news only. Team news: the OUT, likely out and doubtful players at the time."
+}

@@ -263,6 +263,196 @@
         ]
       },
       "tip_utc": "2026-12-10T19:45:00Z"
+    },
+    {
+      "away": "BES",
+      "away_name": "Besiktas",
+      "file": "data/euroleague/E2026/R16/calls/20261210T170708Z.json",
+      "format": 2,
+      "home": "DUB",
+      "home_name": "Dubai Basketball",
+      "id": "E2026-R16-DUB-BES",
+      "pick": {
+        "line": 8.5,
+        "odds": 1.893,
+        "side": "away",
+        "team": "BES"
+      },
+      "published_at": "2026-12-10T17:07:08Z",
+      "sha256": "de7df4e3b56b7cf3281850fe21a4a131faa5a6ecfc686cd65ea01957cfd3b945",
+      "team_news": {
+        "as_of": "2026-12-10T16:42:00Z",
+        "players": [
+          {
+            "club": "DUB",
+            "player": "Davis Bertans",
+            "status": "doubtful"
+          },
+          {
+            "club": "BES",
+            "player": "Wenyen Gabriel",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-11T16:00:00Z",
+      "total_pick": {
+        "line": 172.0,
+        "odds": 1.943,
+        "side": "over"
+      }
+    },
+    {
+      "away": "OLY",
+      "away_name": "Olympiacos",
+      "file": "data/euroleague/E2026/R16/calls/20261210T170708Z.json",
+      "format": 2,
+      "home": "PAN",
+      "home_name": "Panathinaikos",
+      "id": "E2026-R16-PAN-OLY",
+      "published_at": "2026-12-10T17:07:08Z",
+      "sha256": "de7df4e3b56b7cf3281850fe21a4a131faa5a6ecfc686cd65ea01957cfd3b945",
+      "team_news": {
+        "as_of": "2026-12-10T16:42:00Z",
+        "players": [
+          {
+            "club": "PAN",
+            "player": "Eleftherios Mantzoukas",
+            "status": "out"
+          },
+          {
+            "club": "PAN",
+            "player": "Iason Varvaritis",
+            "status": "out"
+          },
+          {
+            "club": "PAN",
+            "player": "Konstantinos Mitoglou",
+            "status": "out"
+          },
+          {
+            "club": "OLY",
+            "player": "Jean Montero",
+            "status": "out"
+          },
+          {
+            "club": "OLY",
+            "player": "Tyler Dorsey",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-11T19:15:00Z",
+      "total_pick": {
+        "line": 164.5,
+        "odds": 1.926,
+        "side": "over"
+      }
+    },
+    {
+      "away": "TEL",
+      "away_name": "Maccabi Tel Aviv",
+      "file": "data/euroleague/E2026/R16/calls/20261210T170708Z.json",
+      "format": 2,
+      "home": "VIR",
+      "home_name": "Virtus Bologna",
+      "id": "E2026-R16-VIR-TEL",
+      "published_at": "2026-12-10T17:07:08Z",
+      "sha256": "de7df4e3b56b7cf3281850fe21a4a131faa5a6ecfc686cd65ea01957cfd3b945",
+      "team_news": {
+        "as_of": "2026-12-10T16:42:00Z",
+        "players": [
+          {
+            "club": "VIR",
+            "player": "Davide Casarin",
+            "status": "out"
+          },
+          {
+            "club": "VIR",
+            "player": "Aliou Diarra",
+            "status": "doubtful"
+          },
+          {
+            "club": "VIR",
+            "player": "Bobi Klintman",
+            "status": "doubtful"
+          },
+          {
+            "club": "VIR",
+            "player": "Marcus Joshua Carr",
+            "status": "doubtful"
+          },
+          {
+            "club": "TEL",
+            "player": "Gabriel Lundberg",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-11T19:30:00Z"
+    },
+    {
+      "away": "BAR",
+      "away_name": "Barcelona",
+      "file": "data/euroleague/E2026/R16/calls/20261210T170708Z.json",
+      "format": 2,
+      "home": "PAR",
+      "home_name": "Partizan",
+      "id": "E2026-R16-PAR-BAR",
+      "pick": {
+        "line": 6.0,
+        "odds": 1.901,
+        "side": "away",
+        "team": "BAR"
+      },
+      "published_at": "2026-12-10T17:07:08Z",
+      "sha256": "de7df4e3b56b7cf3281850fe21a4a131faa5a6ecfc686cd65ea01957cfd3b945",
+      "team_news": {
+        "as_of": "2026-12-10T16:42:00Z",
+        "players": [
+          {
+            "club": "PAR",
+            "player": "Lamar Stevens",
+            "status": "out"
+          },
+          {
+            "club": "PAR",
+            "player": "Luca Vildoza",
+            "status": "out"
+          },
+          {
+            "club": "PAR",
+            "player": "Derek Willis",
+            "status": "doubtful"
+          },
+          {
+            "club": "BAR",
+            "player": "Dario Brizuela",
+            "status": "out"
+          },
+          {
+            "club": "BAR",
+            "player": "Josh Nebo",
+            "status": "out"
+          },
+          {
+            "club": "BAR",
+            "player": "Kevin Punter",
+            "status": "out"
+          },
+          {
+            "club": "BAR",
+            "player": "Yoan Makoundou",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-11T19:45:00Z",
+      "total_pick": {
+        "line": 165.5,
+        "odds": 1.926,
+        "side": "under"
+      }
     }
   ],
   "note": "Each game's call is locked in the file named next to it. Check the file against its SHA-256 and its OpenTimestamps proof (.ots); see data/ledger.csv. This summary lists the picks; the locked files are the record.",
