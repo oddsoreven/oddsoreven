@@ -1,0 +1,62 @@
+{
+  "competition": "EuroLeague",
+  "games": [
+    {
+      "away": "OLY",
+      "away_name": "Olympiacos",
+      "home": "PAN",
+      "home_name": "Panathinaikos",
+      "id": "E2026-R16-PAN-OLY",
+      "pick": {
+        "late": true,
+        "line": 4.5,
+        "odds": 1.93,
+        "side": "away",
+        "team": "OLY"
+      },
+      "reason": {
+        "en": "Line moved in the market",
+        "es": "La línea se movió en el mercado",
+        "it": "La linea si è mossa sul mercato"
+      },
+      "team_news": {
+        "as_of": "2026-12-11T11:01:00Z",
+        "players": [
+          {
+            "club": "PAN",
+            "player": "Eleftherios Mantzoukas",
+            "status": "out"
+          },
+          {
+            "club": "PAN",
+            "player": "Iason Varvaritis",
+            "status": "out"
+          },
+          {
+            "club": "PAN",
+            "player": "Konstantinos Mitoglou",
+            "status": "out"
+          },
+          {
+            "club": "OLY",
+            "player": "Jean Montero",
+            "status": "out"
+          },
+          {
+            "club": "OLY",
+            "player": "Tyler Dorsey",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-11T19:15:00Z",
+      "update_of": "data/euroleague/E2026/R16/calls/20261210T170708Z.json"
+    }
+  ],
+  "published_at": "2026-12-11T14:03:57Z",
+  "round": 16,
+  "season": "E2026",
+  "stage": "update",
+  "terms": "A late pick after team news. The original call is unchanged in its own file. A pick is at the line and odds shown when it was published.",
+  "type": "update"
+}

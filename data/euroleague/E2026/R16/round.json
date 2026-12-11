@@ -347,7 +347,63 @@
         "line": 164.5,
         "odds": 1.926,
         "side": "over"
-      }
+      },
+      "updates": [
+        {
+          "away": "OLY",
+          "away_name": "Olympiacos",
+          "file": "data/euroleague/E2026/R16/calls/20261211T140357Z_update.json",
+          "home": "PAN",
+          "home_name": "Panathinaikos",
+          "id": "E2026-R16-PAN-OLY",
+          "pick": {
+            "late": true,
+            "line": 4.5,
+            "odds": 1.93,
+            "side": "away",
+            "team": "OLY"
+          },
+          "published_at": "2026-12-11T14:03:57Z",
+          "reason": {
+            "en": "Line moved in the market",
+            "es": "La línea se movió en el mercado",
+            "it": "La linea si è mossa sul mercato"
+          },
+          "sha256": "3433a5e8e3a992df9a88074dedd6f1223e06ca76dd782d72659c2889e106e9f2",
+          "team_news": {
+            "as_of": "2026-12-11T11:01:00Z",
+            "players": [
+              {
+                "club": "PAN",
+                "player": "Eleftherios Mantzoukas",
+                "status": "out"
+              },
+              {
+                "club": "PAN",
+                "player": "Iason Varvaritis",
+                "status": "out"
+              },
+              {
+                "club": "PAN",
+                "player": "Konstantinos Mitoglou",
+                "status": "out"
+              },
+              {
+                "club": "OLY",
+                "player": "Jean Montero",
+                "status": "out"
+              },
+              {
+                "club": "OLY",
+                "player": "Tyler Dorsey",
+                "status": "out"
+              }
+            ]
+          },
+          "tip_utc": "2026-12-11T19:15:00Z",
+          "update_of": "data/euroleague/E2026/R16/calls/20261210T170708Z.json"
+        }
+      ]
     },
     {
       "away": "TEL",
