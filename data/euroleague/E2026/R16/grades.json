@@ -1,0 +1,136 @@
+{
+  "E2026-R16-HTA-ASV": {
+    "close": {
+      "at": "2026-12-10T18:37:02Z",
+      "away": 1.893,
+      "home": 1.952,
+      "line": -10.5,
+      "minutes_before": 8,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 81,
+      "home": 110
+    },
+    "format": 2,
+    "result": {
+      "margin": 29,
+      "total": 191
+    },
+    "total_close": {
+      "at": "2026-12-10T18:37:02Z",
+      "line": 179.0
+    },
+    "total_pick": {
+      "close_line": 179.0,
+      "clv": 1.0,
+      "outcome": "W",
+      "units": 0.935
+    }
+  },
+  "E2026-R16-MIL-MUN": {
+    "close": {
+      "at": "2026-12-10T19:27:03Z",
+      "away": 1.917,
+      "home": 1.935,
+      "line": -6.0,
+      "minutes_before": 3,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 66,
+      "home": 81
+    },
+    "format": 2,
+    "result": {
+      "margin": 15,
+      "total": 147
+    }
+  },
+  "E2026-R16-PAM-RED": {
+    "close": {
+      "at": "2026-12-10T19:27:03Z",
+      "away": 1.943,
+      "home": 1.893,
+      "line": -6.5,
+      "minutes_before": 3,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 117,
+      "home": 104
+    },
+    "format": 2,
+    "result": {
+      "margin": -13,
+      "total": 221
+    },
+    "total_close": {
+      "at": "2026-12-10T19:27:03Z",
+      "line": 180.5
+    },
+    "total_pick": {
+      "close_line": 180.5,
+      "clv": -2.0,
+      "outcome": "L",
+      "units": -1.0
+    }
+  },
+  "E2026-R16-PRS-MAD": {
+    "close": {
+      "at": "2026-12-10T19:37:03Z",
+      "away": 1.926,
+      "home": 1.926,
+      "line": 2.5,
+      "minutes_before": 8,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 75,
+      "home": 80
+    },
+    "format": 2,
+    "result": {
+      "margin": 5,
+      "total": 155
+    }
+  },
+  "E2026-R16-ULK-IST": {
+    "close": {
+      "at": "2026-12-10T17:37:02Z",
+      "away": 1.926,
+      "home": 1.926,
+      "line": -7.5,
+      "minutes_before": 8,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 79,
+      "home": 86
+    },
+    "format": 2,
+    "result": {
+      "margin": 7,
+      "total": 165
+    }
+  },
+  "E2026-R16-ZAL-BAS": {
+    "close": {
+      "at": "2026-12-10T17:57:02Z",
+      "away": 1.943,
+      "home": 1.901,
+      "line": -9.5,
+      "minutes_before": 3,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 107,
+      "home": 93
+    },
+    "format": 2,
+    "result": {
+      "margin": -14,
+      "total": 200
+    }
+  }
+}
