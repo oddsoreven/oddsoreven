@@ -1,4 +1,39 @@
 {
+  "E2026-R16-DUB-BES": {
+    "close": {
+      "at": "2026-12-11T15:58:05Z",
+      "away": 1.893,
+      "home": 1.943,
+      "line": -9.5,
+      "minutes_before": 2,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 82,
+      "home": 103
+    },
+    "format": 2,
+    "pick": {
+      "close_line": 9.5,
+      "clv": -1.0,
+      "outcome": "L",
+      "units": -1.0
+    },
+    "result": {
+      "margin": 21,
+      "total": 185
+    },
+    "total_close": {
+      "at": "2026-12-11T15:58:05Z",
+      "line": 174.5
+    },
+    "total_pick": {
+      "close_line": 174.5,
+      "clv": 2.5,
+      "outcome": "W",
+      "units": 0.943
+    }
+  },
   "E2026-R16-HTA-ASV": {
     "close": {
       "at": "2026-12-10T18:37:02Z",
@@ -76,6 +111,82 @@
       "units": -1.0
     }
   },
+  "E2026-R16-PAN-OLY": {
+    "close": {
+      "at": "2026-12-11T19:08:05Z",
+      "away": 1.87,
+      "home": 1.87,
+      "line": -5.5,
+      "minutes_before": 7,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 76,
+      "home": 83
+    },
+    "format": 2,
+    "late": [
+      {
+        "file": "data/euroleague/E2026/R16/calls/20261211T140357Z_update.json",
+        "pick": {
+          "close_line": 5.5,
+          "clv": -1.0,
+          "outcome": "L",
+          "units": -1.0
+        },
+        "published_at": "2026-12-11T14:03:57Z"
+      }
+    ],
+    "result": {
+      "margin": 7,
+      "total": 159
+    },
+    "total_close": {
+      "at": "2026-12-11T19:08:05Z",
+      "line": 160.5
+    },
+    "total_pick": {
+      "close_line": 160.5,
+      "clv": -4.0,
+      "outcome": "L",
+      "units": -1.0
+    }
+  },
+  "E2026-R16-PAR-BAR": {
+    "close": {
+      "at": "2026-12-11T19:38:05Z",
+      "away": 1.917,
+      "home": 1.935,
+      "line": -5.5,
+      "minutes_before": 7,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 76,
+      "home": 83
+    },
+    "format": 2,
+    "pick": {
+      "close_line": 5.5,
+      "clv": 0.5,
+      "outcome": "L",
+      "units": -1.0
+    },
+    "result": {
+      "margin": 7,
+      "total": 159
+    },
+    "total_close": {
+      "at": "2026-12-11T19:38:05Z",
+      "line": 163.5
+    },
+    "total_pick": {
+      "close_line": 163.5,
+      "clv": 2.0,
+      "outcome": "W",
+      "units": 0.926
+    }
+  },
   "E2026-R16-PRS-MAD": {
     "close": {
       "at": "2026-12-10T19:37:03Z",
@@ -112,6 +223,25 @@
     "result": {
       "margin": 7,
       "total": 165
+    }
+  },
+  "E2026-R16-VIR-TEL": {
+    "close": {
+      "at": "2026-12-11T19:28:05Z",
+      "away": 1.962,
+      "home": 1.885,
+      "line": -4.0,
+      "minutes_before": 2,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 87,
+      "home": 100
+    },
+    "format": 2,
+    "result": {
+      "margin": 13,
+      "total": 187
     }
   },
   "E2026-R16-ZAL-BAS": {
