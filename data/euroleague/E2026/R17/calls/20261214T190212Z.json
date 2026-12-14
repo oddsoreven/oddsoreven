@@ -1,0 +1,327 @@
+{
+  "competition": "EuroLeague",
+  "format": 2,
+  "games": [
+    {
+      "away": "ZAL",
+      "away_name": "Zalgiris",
+      "home": "TEL",
+      "home_name": "Maccabi Tel Aviv",
+      "id": "E2026-R17-TEL-ZAL",
+      "pick": {
+        "line": 1.0,
+        "odds": 1.87,
+        "side": "away",
+        "team": "ZAL"
+      },
+      "team_news": {
+        "as_of": "2026-12-14T18:57:00Z",
+        "players": [
+          {
+            "club": "TEL",
+            "player": "Daniel Theis",
+            "status": "out"
+          },
+          {
+            "club": "TEL",
+            "player": "Gabriel Lundberg",
+            "status": "out"
+          },
+          {
+            "club": "ZAL",
+            "player": "Arnas Butkevicius",
+            "status": "out"
+          },
+          {
+            "club": "ZAL",
+            "player": "Dovydas Giedraitis",
+            "status": "out"
+          },
+          {
+            "club": "ZAL",
+            "player": "Kaodirichi Akobundu-Ehiogu",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-15T17:00:00Z",
+      "total_pick": {
+        "line": 177.0,
+        "odds": 1.926,
+        "side": "over"
+      }
+    },
+    {
+      "away": "PAR",
+      "away_name": "Partizan",
+      "home": "IST",
+      "home_name": "Anadolu Efes",
+      "id": "E2026-R17-IST-PAR",
+      "team_news": {
+        "as_of": "2026-12-14T18:57:00Z",
+        "players": [
+          {
+            "club": "IST",
+            "player": "Collin Malcolm",
+            "status": "out"
+          },
+          {
+            "club": "IST",
+            "player": "Isaia Cordinier",
+            "status": "out"
+          },
+          {
+            "club": "IST",
+            "player": "Mike James",
+            "status": "out"
+          },
+          {
+            "club": "IST",
+            "player": "Ercan Osmani",
+            "status": "doubtful"
+          },
+          {
+            "club": "PAR",
+            "player": "Luca Vildoza",
+            "status": "out"
+          },
+          {
+            "club": "PAR",
+            "player": "Mario Nakic",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-15T17:15:00Z"
+    },
+    {
+      "away": "HTA",
+      "away_name": "Hapoel Tel Aviv",
+      "home": "ULK",
+      "home_name": "Fenerbahce",
+      "id": "E2026-R17-ULK-HTA",
+      "pick": {
+        "line": 8.0,
+        "odds": 1.917,
+        "side": "away",
+        "team": "HTA"
+      },
+      "team_news": {
+        "as_of": "2026-12-14T18:57:00Z",
+        "players": [
+          {
+            "club": "ULK",
+            "player": "Braxton Key",
+            "status": "out"
+          },
+          {
+            "club": "ULK",
+            "player": "Nicolo Melli",
+            "status": "out"
+          },
+          {
+            "club": "HTA",
+            "player": "Tamir Blatt",
+            "status": "out"
+          },
+          {
+            "club": "HTA",
+            "player": "Bruno Caboclo",
+            "status": "doubtful"
+          },
+          {
+            "club": "HTA",
+            "player": "Vasilije Micic",
+            "status": "doubtful"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-15T19:15:00Z"
+    },
+    {
+      "away": "DUB",
+      "away_name": "Dubai Basketball",
+      "home": "PAM",
+      "home_name": "Valencia Basket",
+      "id": "E2026-R17-PAM-DUB",
+      "pick": {
+        "line": -3.0,
+        "odds": 1.893,
+        "side": "home",
+        "team": "PAM"
+      },
+      "team_news": {
+        "as_of": "2026-12-14T18:57:00Z",
+        "players": [
+          {
+            "club": "PAM",
+            "player": "Nate Reuvers",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-15T19:30:00Z"
+    },
+    {
+      "away": "ASV",
+      "away_name": "ASVEL",
+      "home": "VIR",
+      "home_name": "Virtus Bologna",
+      "id": "E2026-R17-VIR-ASV",
+      "team_news": {
+        "as_of": "2026-12-14T18:57:00Z",
+        "players": [
+          {
+            "club": "VIR",
+            "player": "Davide Casarin",
+            "status": "out"
+          },
+          {
+            "club": "ASV",
+            "player": "Yves Pons",
+            "status": "out"
+          },
+          {
+            "club": "ASV",
+            "player": "Jae Crowder",
+            "status": "doubtful"
+          },
+          {
+            "club": "ASV",
+            "player": "Juhann Begarin",
+            "status": "doubtful"
+          },
+          {
+            "club": "ASV",
+            "player": "Patrick Mills",
+            "status": "doubtful"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-15T19:30:00Z",
+      "total_pick": {
+        "line": 183.5,
+        "odds": 1.926,
+        "side": "under"
+      }
+    },
+    {
+      "away": "MUN",
+      "away_name": "Bayern Munich",
+      "home": "MAD",
+      "home_name": "Real Madrid",
+      "id": "E2026-R17-MAD-MUN",
+      "pick": {
+        "line": 14.5,
+        "odds": 1.901,
+        "side": "away",
+        "team": "MUN"
+      },
+      "team_news": {
+        "as_of": "2026-12-14T18:57:00Z",
+        "players": [
+          {
+            "club": "MAD",
+            "player": "Gabriel Deck",
+            "status": "out"
+          },
+          {
+            "club": "MAD",
+            "player": "Max Shulga",
+            "status": "out"
+          },
+          {
+            "club": "MAD",
+            "player": "Usman Garuba",
+            "status": "out"
+          },
+          {
+            "club": "MAD",
+            "player": "Alberto Abalde",
+            "status": "doubtful"
+          },
+          {
+            "club": "MAD",
+            "player": "Mikael Jantunen",
+            "status": "doubtful"
+          },
+          {
+            "club": "MAD",
+            "player": "Olivier Sarr",
+            "status": "doubtful"
+          },
+          {
+            "club": "MUN",
+            "player": "MarJon Beauchamp",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-15T19:45:00Z"
+    },
+    {
+      "away": "OLY",
+      "away_name": "Olympiacos",
+      "home": "PRS",
+      "home_name": "Paris Basketball",
+      "id": "E2026-R17-PRS-OLY",
+      "pick": {
+        "line": -1.5,
+        "odds": 1.909,
+        "side": "away",
+        "team": "OLY"
+      },
+      "team_news": {
+        "as_of": "2026-12-14T18:57:00Z",
+        "players": [
+          {
+            "club": "PRS",
+            "player": "Tyson Etienne",
+            "status": "out"
+          },
+          {
+            "club": "PRS",
+            "player": "Maozinha Pereira",
+            "status": "doubtful"
+          },
+          {
+            "club": "OLY",
+            "player": "Antonios Karagiannidis",
+            "status": "out"
+          },
+          {
+            "club": "OLY",
+            "player": "Georgios Bourneles",
+            "status": "out"
+          },
+          {
+            "club": "OLY",
+            "player": "Jean Montero",
+            "status": "out"
+          },
+          {
+            "club": "OLY",
+            "player": "Tyler Dorsey",
+            "status": "out"
+          },
+          {
+            "club": "OLY",
+            "player": "Aleksandr Vezenkov",
+            "status": "doubtful"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-15T19:45:00Z",
+      "total_pick": {
+        "line": 175.0,
+        "odds": 1.909,
+        "side": "over"
+      }
+    }
+  ],
+  "published_at": "2026-12-14T19:02:12Z",
+  "round": 17,
+  "season": "E2026",
+  "stage": "early",
+  "terms": "A pick is the side we take, at the line and odds shown when it was published; its line is from its own side (handicap) or over/under (total). A push on a whole-number line is void. A game with no pick is listed with its team news only. Team news: the OUT, likely out and doubtful players at the time."
+}
