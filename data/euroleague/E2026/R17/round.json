@@ -345,6 +345,148 @@
         "odds": 1.909,
         "side": "over"
       }
+    },
+    {
+      "away": "MIL",
+      "away_name": "Olimpia Milano",
+      "file": "data/euroleague/E2026/R17/calls/20261215T182610Z.json",
+      "format": 2,
+      "home": "BES",
+      "home_name": "Besiktas",
+      "id": "E2026-R17-BES-MIL",
+      "published_at": "2026-12-15T18:26:10Z",
+      "sha256": "7042cc67006ee8791ae0741f5ee6bef789598dd783276764d0f7c8e13b9e4850",
+      "team_news": {
+        "as_of": "2026-12-15T18:24:00Z",
+        "players": [
+          {
+            "club": "BES",
+            "player": "Wenyen Gabriel",
+            "status": "out"
+          },
+          {
+            "club": "BES",
+            "player": "Metecan Birsen",
+            "status": "doubtful"
+          },
+          {
+            "club": "MIL",
+            "player": "Devin Booker",
+            "status": "out"
+          },
+          {
+            "club": "MIL",
+            "player": "Marko Guduric",
+            "status": "out"
+          },
+          {
+            "club": "MIL",
+            "player": "Alec Peters",
+            "status": "doubtful"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-16T17:00:00Z"
+    },
+    {
+      "away": "RED",
+      "away_name": "Crvena Zvezda",
+      "file": "data/euroleague/E2026/R17/calls/20261215T182610Z.json",
+      "format": 2,
+      "home": "PAN",
+      "home_name": "Panathinaikos",
+      "id": "E2026-R17-PAN-RED",
+      "pick": {
+        "line": 9.5,
+        "odds": 1.901,
+        "side": "away",
+        "team": "RED"
+      },
+      "published_at": "2026-12-15T18:26:10Z",
+      "sha256": "7042cc67006ee8791ae0741f5ee6bef789598dd783276764d0f7c8e13b9e4850",
+      "team_news": {
+        "as_of": "2026-12-15T18:24:00Z",
+        "players": [
+          {
+            "club": "PAN",
+            "player": "Iason Varvaritis",
+            "status": "out"
+          },
+          {
+            "club": "PAN",
+            "player": "Konstantinos Mitoglou",
+            "status": "doubtful"
+          },
+          {
+            "club": "RED",
+            "player": "Jared Butler",
+            "status": "out"
+          },
+          {
+            "club": "RED",
+            "player": "Nikola Djurisic",
+            "status": "out"
+          },
+          {
+            "club": "RED",
+            "player": "Semi Ojeleye",
+            "status": "out"
+          },
+          {
+            "club": "RED",
+            "player": "Stefan Miljenovic",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-16T19:15:00Z"
+    },
+    {
+      "away": "BAR",
+      "away_name": "Barcelona",
+      "file": "data/euroleague/E2026/R17/calls/20261215T182610Z.json",
+      "format": 2,
+      "home": "BAS",
+      "home_name": "Baskonia",
+      "id": "E2026-R17-BAS-BAR",
+      "published_at": "2026-12-15T18:26:10Z",
+      "sha256": "7042cc67006ee8791ae0741f5ee6bef789598dd783276764d0f7c8e13b9e4850",
+      "team_news": {
+        "as_of": "2026-12-15T18:24:00Z",
+        "players": [
+          {
+            "club": "BAS",
+            "player": "Kenneth Faried",
+            "status": "doubtful"
+          },
+          {
+            "club": "BAS",
+            "player": "Rodions Kurucs",
+            "status": "doubtful"
+          },
+          {
+            "club": "BAR",
+            "player": "Josh Nebo",
+            "status": "out"
+          },
+          {
+            "club": "BAR",
+            "player": "Justin Minaya",
+            "status": "out"
+          },
+          {
+            "club": "BAR",
+            "player": "Kevin Punter",
+            "status": "out"
+          },
+          {
+            "club": "BAR",
+            "player": "Yoan Makoundou",
+            "status": "likely_out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-16T19:30:00Z"
     }
   ],
   "note": "Each game's call is locked in the file named next to it. Check the file against its SHA-256 and its OpenTimestamps proof (.ots); see data/ledger.csv. This summary lists the picks; the locked files are the record.",

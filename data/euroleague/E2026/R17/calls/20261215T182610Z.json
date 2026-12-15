@@ -1,0 +1,141 @@
+{
+  "competition": "EuroLeague",
+  "format": 2,
+  "games": [
+    {
+      "away": "MIL",
+      "away_name": "Olimpia Milano",
+      "home": "BES",
+      "home_name": "Besiktas",
+      "id": "E2026-R17-BES-MIL",
+      "team_news": {
+        "as_of": "2026-12-15T18:24:00Z",
+        "players": [
+          {
+            "club": "BES",
+            "player": "Wenyen Gabriel",
+            "status": "out"
+          },
+          {
+            "club": "BES",
+            "player": "Metecan Birsen",
+            "status": "doubtful"
+          },
+          {
+            "club": "MIL",
+            "player": "Devin Booker",
+            "status": "out"
+          },
+          {
+            "club": "MIL",
+            "player": "Marko Guduric",
+            "status": "out"
+          },
+          {
+            "club": "MIL",
+            "player": "Alec Peters",
+            "status": "doubtful"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-16T17:00:00Z"
+    },
+    {
+      "away": "RED",
+      "away_name": "Crvena Zvezda",
+      "home": "PAN",
+      "home_name": "Panathinaikos",
+      "id": "E2026-R17-PAN-RED",
+      "pick": {
+        "line": 9.5,
+        "odds": 1.901,
+        "side": "away",
+        "team": "RED"
+      },
+      "team_news": {
+        "as_of": "2026-12-15T18:24:00Z",
+        "players": [
+          {
+            "club": "PAN",
+            "player": "Iason Varvaritis",
+            "status": "out"
+          },
+          {
+            "club": "PAN",
+            "player": "Konstantinos Mitoglou",
+            "status": "doubtful"
+          },
+          {
+            "club": "RED",
+            "player": "Jared Butler",
+            "status": "out"
+          },
+          {
+            "club": "RED",
+            "player": "Nikola Djurisic",
+            "status": "out"
+          },
+          {
+            "club": "RED",
+            "player": "Semi Ojeleye",
+            "status": "out"
+          },
+          {
+            "club": "RED",
+            "player": "Stefan Miljenovic",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-16T19:15:00Z"
+    },
+    {
+      "away": "BAR",
+      "away_name": "Barcelona",
+      "home": "BAS",
+      "home_name": "Baskonia",
+      "id": "E2026-R17-BAS-BAR",
+      "team_news": {
+        "as_of": "2026-12-15T18:24:00Z",
+        "players": [
+          {
+            "club": "BAS",
+            "player": "Kenneth Faried",
+            "status": "doubtful"
+          },
+          {
+            "club": "BAS",
+            "player": "Rodions Kurucs",
+            "status": "doubtful"
+          },
+          {
+            "club": "BAR",
+            "player": "Josh Nebo",
+            "status": "out"
+          },
+          {
+            "club": "BAR",
+            "player": "Justin Minaya",
+            "status": "out"
+          },
+          {
+            "club": "BAR",
+            "player": "Kevin Punter",
+            "status": "out"
+          },
+          {
+            "club": "BAR",
+            "player": "Yoan Makoundou",
+            "status": "likely_out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-16T19:30:00Z"
+    }
+  ],
+  "published_at": "2026-12-15T18:26:10Z",
+  "round": 17,
+  "season": "E2026",
+  "stage": "early",
+  "terms": "A pick is the side we take, at the line and odds shown when it was published; its line is from its own side (handicap) or over/under (total). A push on a whole-number line is void. A game with no pick is listed with its team news only. Team news: the OUT, likely out and doubtful players at the time."
+}
