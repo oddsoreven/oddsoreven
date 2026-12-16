@@ -1,0 +1,70 @@
+{
+  "competition": "EuroLeague",
+  "format": 2,
+  "games": [
+    {
+      "away": "ZAL",
+      "away_name": "Zalgiris",
+      "home": "HTA",
+      "home_name": "Hapoel Tel Aviv",
+      "id": "E2026-R18-HTA-ZAL",
+      "team_news": {
+        "as_of": "2026-12-16T17:54:00Z",
+        "players": []
+      },
+      "tip_utc": "2026-12-17T18:00:00Z",
+      "total_pick": {
+        "line": 174.0,
+        "odds": 1.943,
+        "side": "over"
+      }
+    },
+    {
+      "away": "DUB",
+      "away_name": "Dubai Basketball",
+      "home": "ASV",
+      "home_name": "ASVEL",
+      "id": "E2026-R18-ASV-DUB",
+      "pick": {
+        "line": 7.0,
+        "odds": 1.917,
+        "side": "home",
+        "team": "ASV"
+      },
+      "team_news": {
+        "as_of": "2026-12-16T17:54:00Z",
+        "players": []
+      },
+      "tip_utc": "2026-12-17T19:00:00Z"
+    },
+    {
+      "away": "TEL",
+      "away_name": "Maccabi Tel Aviv",
+      "home": "ULK",
+      "home_name": "Fenerbahce",
+      "id": "E2026-R18-ULK-TEL",
+      "team_news": {
+        "as_of": "2026-12-16T17:54:00Z",
+        "players": []
+      },
+      "tip_utc": "2026-12-17T19:00:00Z"
+    },
+    {
+      "away": "PAM",
+      "away_name": "Valencia Basket",
+      "home": "MAD",
+      "home_name": "Real Madrid",
+      "id": "E2026-R18-MAD-PAM",
+      "team_news": {
+        "as_of": "2026-12-16T17:54:00Z",
+        "players": []
+      },
+      "tip_utc": "2026-12-17T19:45:00Z"
+    }
+  ],
+  "published_at": "2026-12-16T18:00:31Z",
+  "round": 18,
+  "season": "E2026",
+  "stage": "early",
+  "terms": "A pick is the side we take, at the line and odds shown when it was published; its line is from its own side (handicap) or over/under (total). A push on a whole-number line is void. A game with no pick is listed with its team news only. Team news: the OUT, likely out and doubtful players at the time."
+}

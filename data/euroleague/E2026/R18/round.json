@@ -1,0 +1,84 @@
+{
+  "competition": "EuroLeague",
+  "format": 2,
+  "games": [
+    {
+      "away": "ZAL",
+      "away_name": "Zalgiris",
+      "file": "data/euroleague/E2026/R18/calls/20261216T180031Z.json",
+      "format": 2,
+      "home": "HTA",
+      "home_name": "Hapoel Tel Aviv",
+      "id": "E2026-R18-HTA-ZAL",
+      "published_at": "2026-12-16T18:00:31Z",
+      "sha256": "42a717755f5e140da9bc387f2a754e4877b6e018df9c09c3b92b6ef2e6a4d504",
+      "team_news": {
+        "as_of": "2026-12-16T17:54:00Z",
+        "players": []
+      },
+      "tip_utc": "2026-12-17T18:00:00Z",
+      "total_pick": {
+        "line": 174.0,
+        "odds": 1.943,
+        "side": "over"
+      }
+    },
+    {
+      "away": "DUB",
+      "away_name": "Dubai Basketball",
+      "file": "data/euroleague/E2026/R18/calls/20261216T180031Z.json",
+      "format": 2,
+      "home": "ASV",
+      "home_name": "ASVEL",
+      "id": "E2026-R18-ASV-DUB",
+      "pick": {
+        "line": 7.0,
+        "odds": 1.917,
+        "side": "home",
+        "team": "ASV"
+      },
+      "published_at": "2026-12-16T18:00:31Z",
+      "sha256": "42a717755f5e140da9bc387f2a754e4877b6e018df9c09c3b92b6ef2e6a4d504",
+      "team_news": {
+        "as_of": "2026-12-16T17:54:00Z",
+        "players": []
+      },
+      "tip_utc": "2026-12-17T19:00:00Z"
+    },
+    {
+      "away": "TEL",
+      "away_name": "Maccabi Tel Aviv",
+      "file": "data/euroleague/E2026/R18/calls/20261216T180031Z.json",
+      "format": 2,
+      "home": "ULK",
+      "home_name": "Fenerbahce",
+      "id": "E2026-R18-ULK-TEL",
+      "published_at": "2026-12-16T18:00:31Z",
+      "sha256": "42a717755f5e140da9bc387f2a754e4877b6e018df9c09c3b92b6ef2e6a4d504",
+      "team_news": {
+        "as_of": "2026-12-16T17:54:00Z",
+        "players": []
+      },
+      "tip_utc": "2026-12-17T19:00:00Z"
+    },
+    {
+      "away": "PAM",
+      "away_name": "Valencia Basket",
+      "file": "data/euroleague/E2026/R18/calls/20261216T180031Z.json",
+      "format": 2,
+      "home": "MAD",
+      "home_name": "Real Madrid",
+      "id": "E2026-R18-MAD-PAM",
+      "published_at": "2026-12-16T18:00:31Z",
+      "sha256": "42a717755f5e140da9bc387f2a754e4877b6e018df9c09c3b92b6ef2e6a4d504",
+      "team_news": {
+        "as_of": "2026-12-16T17:54:00Z",
+        "players": []
+      },
+      "tip_utc": "2026-12-17T19:45:00Z"
+    }
+  ],
+  "note": "Each game's call is locked in the file named next to it. Check the file against its SHA-256 and its OpenTimestamps proof (.ots); see data/ledger.csv. This summary lists the picks; the locked files are the record.",
+  "round": 18,
+  "season": "E2026"
+}
