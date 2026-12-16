@@ -1,4 +1,42 @@
 {
+  "E2026-R17-BAS-BAR": {
+    "close": {
+      "at": "2026-12-16T19:27:53Z",
+      "away": 1.935,
+      "home": 1.909,
+      "line": -1.5,
+      "minutes_before": 2,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 72,
+      "home": 78
+    },
+    "format": 2,
+    "result": {
+      "margin": 6,
+      "total": 150
+    }
+  },
+  "E2026-R17-BES-MIL": {
+    "close": {
+      "at": "2026-12-16T16:57:53Z",
+      "away": 1.901,
+      "home": 1.952,
+      "line": 2.5,
+      "minutes_before": 2,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 84,
+      "home": 77
+    },
+    "format": 2,
+    "result": {
+      "margin": -7,
+      "total": 161
+    }
+  },
   "E2026-R17-IST-PAR": {
     "close": {
       "at": "2026-12-15T17:09:26Z",
@@ -66,6 +104,31 @@
     "result": {
       "margin": 17,
       "total": 171
+    }
+  },
+  "E2026-R17-PAN-RED": {
+    "close": {
+      "at": "2026-12-16T19:07:53Z",
+      "away": 1.962,
+      "home": 1.893,
+      "line": -9.5,
+      "minutes_before": 7,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 103,
+      "home": 91
+    },
+    "format": 2,
+    "pick": {
+      "close_line": 9.5,
+      "clv": 0.0,
+      "outcome": "W",
+      "units": 0.901
+    },
+    "result": {
+      "margin": -12,
+      "total": 194
     }
   },
   "E2026-R17-PRS-OLY": {
