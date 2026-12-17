@@ -76,6 +76,277 @@
         "players": []
       },
       "tip_utc": "2026-12-17T19:45:00Z"
+    },
+    {
+      "away": "MIL",
+      "away_name": "Olimpia Milano",
+      "file": "data/euroleague/E2026/R18/calls/20261217T172817Z.json",
+      "format": 2,
+      "home": "IST",
+      "home_name": "Anadolu Efes",
+      "id": "E2026-R18-IST-MIL",
+      "published_at": "2026-12-17T17:28:17Z",
+      "sha256": "92aaa02e961b3c3ae7cbe4156c325a28aafc23608eed71e0be0848354aaecdde",
+      "team_news": {
+        "as_of": "2026-12-17T16:56:00Z",
+        "players": [
+          {
+            "club": "IST",
+            "player": "Collin Malcolm",
+            "status": "out"
+          },
+          {
+            "club": "IST",
+            "player": "Isaia Cordinier",
+            "status": "out"
+          },
+          {
+            "club": "IST",
+            "player": "Mike James",
+            "status": "out"
+          },
+          {
+            "club": "IST",
+            "player": "Ercan Osmani",
+            "status": "doubtful"
+          },
+          {
+            "club": "MIL",
+            "player": "Devin Booker",
+            "status": "out"
+          },
+          {
+            "club": "MIL",
+            "player": "Marko Guduric",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-18T17:30:00Z",
+      "total_pick": {
+        "line": 166.0,
+        "odds": 1.952,
+        "side": "over"
+      }
+    },
+    {
+      "away": "PAR",
+      "away_name": "Partizan",
+      "file": "data/euroleague/E2026/R18/calls/20261217T172817Z.json",
+      "format": 2,
+      "home": "OLY",
+      "home_name": "Olympiacos",
+      "id": "E2026-R18-OLY-PAR",
+      "published_at": "2026-12-17T17:28:17Z",
+      "sha256": "92aaa02e961b3c3ae7cbe4156c325a28aafc23608eed71e0be0848354aaecdde",
+      "team_news": {
+        "as_of": "2026-12-17T16:56:00Z",
+        "players": [
+          {
+            "club": "OLY",
+            "player": "Jean Montero",
+            "status": "out"
+          },
+          {
+            "club": "OLY",
+            "player": "Kostas Papanikolaou",
+            "status": "out"
+          },
+          {
+            "club": "PAR",
+            "player": "Luca Vildoza",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-18T18:30:00Z",
+      "total_pick": {
+        "line": 163.5,
+        "odds": 1.917,
+        "side": "under"
+      }
+    },
+    {
+      "away": "PRS",
+      "away_name": "Paris Basketball",
+      "file": "data/euroleague/E2026/R18/calls/20261217T172817Z.json",
+      "format": 2,
+      "home": "BAS",
+      "home_name": "Baskonia",
+      "id": "E2026-R18-BAS-PRS",
+      "published_at": "2026-12-17T17:28:17Z",
+      "sha256": "92aaa02e961b3c3ae7cbe4156c325a28aafc23608eed71e0be0848354aaecdde",
+      "team_news": {
+        "as_of": "2026-12-17T16:56:00Z",
+        "players": [
+          {
+            "club": "BAS",
+            "player": "Pedro Souza",
+            "status": "out"
+          },
+          {
+            "club": "BAS",
+            "player": "Thierry Henry Alves De Souza",
+            "status": "out"
+          },
+          {
+            "club": "BAS",
+            "player": "Kenneth Faried",
+            "status": "doubtful"
+          },
+          {
+            "club": "BAS",
+            "player": "Zacharie Perrin",
+            "status": "doubtful"
+          },
+          {
+            "club": "PRS",
+            "player": "Jared Rhoden",
+            "status": "doubtful"
+          },
+          {
+            "club": "PRS",
+            "player": "Maozinha Pereira",
+            "status": "doubtful"
+          },
+          {
+            "club": "PRS",
+            "player": "Rodrigue Beaubois",
+            "status": "doubtful"
+          },
+          {
+            "club": "PRS",
+            "player": "Tyson Etienne",
+            "status": "doubtful"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-18T19:30:00Z",
+      "total_pick": {
+        "line": 183.0,
+        "odds": 1.935,
+        "side": "under"
+      }
+    },
+    {
+      "away": "BES",
+      "away_name": "Besiktas",
+      "file": "data/euroleague/E2026/R18/calls/20261217T172817Z.json",
+      "format": 2,
+      "home": "RED",
+      "home_name": "Crvena Zvezda",
+      "id": "E2026-R18-RED-BES",
+      "pick": {
+        "line": 10.5,
+        "odds": 1.935,
+        "side": "away",
+        "team": "BES"
+      },
+      "published_at": "2026-12-17T17:28:17Z",
+      "sha256": "92aaa02e961b3c3ae7cbe4156c325a28aafc23608eed71e0be0848354aaecdde",
+      "team_news": {
+        "as_of": "2026-12-17T16:56:00Z",
+        "players": [
+          {
+            "club": "RED",
+            "player": "Nikola Djurisic",
+            "status": "out"
+          },
+          {
+            "club": "RED",
+            "player": "Stefan Miljenovic",
+            "status": "out"
+          },
+          {
+            "club": "RED",
+            "player": "Jared Butler",
+            "status": "doubtful"
+          },
+          {
+            "club": "RED",
+            "player": "Semi Ojeleye",
+            "status": "doubtful"
+          },
+          {
+            "club": "BES",
+            "player": "Wenyen Gabriel",
+            "status": "out"
+          },
+          {
+            "club": "BES",
+            "player": "Ante Zizic",
+            "status": "doubtful"
+          },
+          {
+            "club": "BES",
+            "player": "Lonnie Walker IV",
+            "status": "doubtful"
+          },
+          {
+            "club": "BES",
+            "player": "Metecan Birsen",
+            "status": "doubtful"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-18T19:30:00Z",
+      "total_pick": {
+        "line": 172.5,
+        "odds": 1.926,
+        "side": "over"
+      }
+    },
+    {
+      "away": "VIR",
+      "away_name": "Virtus Bologna",
+      "file": "data/euroleague/E2026/R18/calls/20261217T172817Z.json",
+      "format": 2,
+      "home": "BAR",
+      "home_name": "Barcelona",
+      "id": "E2026-R18-BAR-VIR",
+      "published_at": "2026-12-17T17:28:17Z",
+      "sha256": "92aaa02e961b3c3ae7cbe4156c325a28aafc23608eed71e0be0848354aaecdde",
+      "team_news": {
+        "as_of": "2026-12-17T16:56:00Z",
+        "players": [
+          {
+            "club": "BAR",
+            "player": "Josh Nebo",
+            "status": "out"
+          },
+          {
+            "club": "BAR",
+            "player": "Justin Minaya",
+            "status": "out"
+          },
+          {
+            "club": "BAR",
+            "player": "Yoan Makoundou",
+            "status": "out"
+          },
+          {
+            "club": "BAR",
+            "player": "Dain Dainja",
+            "status": "doubtful"
+          },
+          {
+            "club": "BAR",
+            "player": "Kevin Punter",
+            "status": "doubtful"
+          },
+          {
+            "club": "VIR",
+            "player": "Davide Casarin",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-18T19:45:00Z",
+      "total_pick": {
+        "line": 180.0,
+        "odds": 1.909,
+        "side": "under"
+      }
     }
   ],
   "note": "Each game's call is locked in the file named next to it. Check the file against its SHA-256 and its OpenTimestamps proof (.ots); see data/ledger.csv. This summary lists the picks; the locked files are the record.",
