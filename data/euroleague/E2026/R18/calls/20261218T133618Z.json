@@ -1,0 +1,60 @@
+{
+  "competition": "EuroLeague",
+  "format": 2,
+  "games": [
+    {
+      "away": "PAN",
+      "away_name": "Panathinaikos",
+      "home": "MUN",
+      "home_name": "Bayern Munich",
+      "id": "E2026-R18-MUN-PAN",
+      "pick": {
+        "line": 6.0,
+        "odds": 1.909,
+        "side": "home",
+        "team": "MUN"
+      },
+      "team_news": {
+        "as_of": "2026-12-18T11:02:00Z",
+        "players": [
+          {
+            "club": "MUN",
+            "player": "MarJon Beauchamp",
+            "status": "out"
+          },
+          {
+            "club": "MUN",
+            "player": "Vladimir Lucic",
+            "status": "doubtful"
+          },
+          {
+            "club": "PAN",
+            "player": "Eleftherios Mantzoukas",
+            "status": "out"
+          },
+          {
+            "club": "PAN",
+            "player": "Konstantinos Mitoglou",
+            "status": "out"
+          },
+          {
+            "club": "PAN",
+            "player": "Nigel Hayes-Davis",
+            "status": "out"
+          },
+          {
+            "club": "PAN",
+            "player": "Panagiotis Kalaitzakis",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-18T19:00:00Z"
+    }
+  ],
+  "published_at": "2026-12-18T13:36:18Z",
+  "round": 18,
+  "season": "E2026",
+  "stage": "early",
+  "terms": "A pick is the side we take, at the line and odds shown when it was published; its line is from its own side (handicap) or over/under (total). A push on a whole-number line is void. A game with no pick is listed with its team news only. Team news: the OUT, likely out and doubtful players at the time."
+}

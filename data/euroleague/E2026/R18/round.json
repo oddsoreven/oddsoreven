@@ -167,6 +167,59 @@
       }
     },
     {
+      "away": "PAN",
+      "away_name": "Panathinaikos",
+      "file": "data/euroleague/E2026/R18/calls/20261218T133618Z.json",
+      "format": 2,
+      "home": "MUN",
+      "home_name": "Bayern Munich",
+      "id": "E2026-R18-MUN-PAN",
+      "pick": {
+        "line": 6.0,
+        "odds": 1.909,
+        "side": "home",
+        "team": "MUN"
+      },
+      "published_at": "2026-12-18T13:36:18Z",
+      "sha256": "34d5e1b66e19eb02845727542fc23772b9a6baba4a8c072ce82b9263df0b2984",
+      "team_news": {
+        "as_of": "2026-12-18T11:02:00Z",
+        "players": [
+          {
+            "club": "MUN",
+            "player": "MarJon Beauchamp",
+            "status": "out"
+          },
+          {
+            "club": "MUN",
+            "player": "Vladimir Lucic",
+            "status": "doubtful"
+          },
+          {
+            "club": "PAN",
+            "player": "Eleftherios Mantzoukas",
+            "status": "out"
+          },
+          {
+            "club": "PAN",
+            "player": "Konstantinos Mitoglou",
+            "status": "out"
+          },
+          {
+            "club": "PAN",
+            "player": "Nigel Hayes-Davis",
+            "status": "out"
+          },
+          {
+            "club": "PAN",
+            "player": "Panagiotis Kalaitzakis",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-18T19:00:00Z"
+    },
+    {
       "away": "PRS",
       "away_name": "Paris Basketball",
       "file": "data/euroleague/E2026/R18/calls/20261217T172817Z.json",
