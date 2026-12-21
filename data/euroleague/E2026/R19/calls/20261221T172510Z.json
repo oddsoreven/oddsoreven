@@ -1,0 +1,257 @@
+{
+  "competition": "EuroLeague",
+  "format": 2,
+  "games": [
+    {
+      "away": "ULK",
+      "away_name": "Fenerbahce",
+      "home": "BES",
+      "home_name": "Besiktas",
+      "id": "E2026-R19-BES-ULK",
+      "pick": {
+        "line": 6.0,
+        "odds": 1.926,
+        "side": "home",
+        "team": "BES"
+      },
+      "team_news": {
+        "as_of": "2026-12-21T17:08:00Z",
+        "players": [
+          {
+            "club": "BES",
+            "player": "Wenyen Gabriel",
+            "status": "out"
+          },
+          {
+            "club": "BES",
+            "player": "Ante Zizic",
+            "status": "doubtful"
+          },
+          {
+            "club": "BES",
+            "player": "Devon Dotson",
+            "status": "doubtful"
+          },
+          {
+            "club": "BES",
+            "player": "Lonnie Walker IV",
+            "status": "doubtful"
+          },
+          {
+            "club": "BES",
+            "player": "Metecan Birsen",
+            "status": "doubtful"
+          },
+          {
+            "club": "BES",
+            "player": "Reggie Perry",
+            "status": "doubtful"
+          },
+          {
+            "club": "ULK",
+            "player": "Braxton Key",
+            "status": "doubtful"
+          },
+          {
+            "club": "ULK",
+            "player": "Nicolo Melli",
+            "status": "doubtful"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-22T17:00:00Z"
+    },
+    {
+      "away": "PAR",
+      "away_name": "Partizan",
+      "home": "HTA",
+      "home_name": "Hapoel Tel Aviv",
+      "id": "E2026-R19-HTA-PAR",
+      "team_news": {
+        "as_of": "2026-12-21T17:08:00Z",
+        "players": [
+          {
+            "club": "HTA",
+            "player": "Tamir Blatt",
+            "status": "out"
+          },
+          {
+            "club": "HTA",
+            "player": "Bruno Caboclo",
+            "status": "doubtful"
+          },
+          {
+            "club": "PAR",
+            "player": "Luca Vildoza",
+            "status": "out"
+          },
+          {
+            "club": "PAR",
+            "player": "Vanja Marinkovic",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-22T18:45:00Z",
+      "total_pick": {
+        "line": 166.5,
+        "odds": 1.952,
+        "side": "over"
+      }
+    },
+    {
+      "away": "BAR",
+      "away_name": "Barcelona",
+      "home": "ASV",
+      "home_name": "ASVEL",
+      "id": "E2026-R19-ASV-BAR",
+      "team_news": {
+        "as_of": "2026-12-21T17:08:00Z",
+        "players": [
+          {
+            "club": "ASV",
+            "player": "Mathis Dossou-Yovo",
+            "status": "out"
+          },
+          {
+            "club": "ASV",
+            "player": "Yves Pons",
+            "status": "out"
+          },
+          {
+            "club": "ASV",
+            "player": "Juhann Begarin",
+            "status": "doubtful"
+          },
+          {
+            "club": "BAR",
+            "player": "Josh Nebo",
+            "status": "out"
+          },
+          {
+            "club": "BAR",
+            "player": "Justin Minaya",
+            "status": "out"
+          },
+          {
+            "club": "BAR",
+            "player": "Yoan Makoundou",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-22T19:00:00Z",
+      "total_pick": {
+        "line": 182.0,
+        "odds": 1.909,
+        "side": "under"
+      }
+    },
+    {
+      "away": "OLY",
+      "away_name": "Olympiacos",
+      "home": "MUN",
+      "home_name": "Bayern Munich",
+      "id": "E2026-R19-MUN-OLY",
+      "team_news": {
+        "as_of": "2026-12-21T17:08:00Z",
+        "players": [
+          {
+            "club": "MUN",
+            "player": "MarJon Beauchamp",
+            "status": "out"
+          },
+          {
+            "club": "MUN",
+            "player": "Duane Washington Jr.",
+            "status": "doubtful"
+          },
+          {
+            "club": "MUN",
+            "player": "Justus Hollatz",
+            "status": "doubtful"
+          },
+          {
+            "club": "OLY",
+            "player": "Antonios Karagiannidis",
+            "status": "out"
+          },
+          {
+            "club": "OLY",
+            "player": "Georgios Bourneles",
+            "status": "out"
+          },
+          {
+            "club": "OLY",
+            "player": "Jean Montero",
+            "status": "out"
+          },
+          {
+            "club": "OLY",
+            "player": "Kostas Papanikolaou",
+            "status": "out"
+          },
+          {
+            "club": "OLY",
+            "player": "Tyler Dorsey",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-22T19:00:00Z",
+      "total_pick": {
+        "line": 169.5,
+        "odds": 1.926,
+        "side": "over"
+      }
+    },
+    {
+      "away": "MAD",
+      "away_name": "Real Madrid",
+      "home": "VIR",
+      "home_name": "Virtus Bologna",
+      "id": "E2026-R19-VIR-MAD",
+      "team_news": {
+        "as_of": "2026-12-21T17:08:00Z",
+        "players": [
+          {
+            "club": "VIR",
+            "player": "Davide Casarin",
+            "status": "out"
+          },
+          {
+            "club": "VIR",
+            "player": "Derrick Alston Jr.",
+            "status": "doubtful"
+          },
+          {
+            "club": "MAD",
+            "player": "Gabriel Deck",
+            "status": "out"
+          },
+          {
+            "club": "MAD",
+            "player": "Usman Garuba",
+            "status": "out"
+          },
+          {
+            "club": "MAD",
+            "player": "Olivier Sarr",
+            "status": "doubtful"
+          },
+          {
+            "club": "MAD",
+            "player": "Timothe Luwawu-Cabarrot",
+            "status": "doubtful"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-22T19:30:00Z"
+    }
+  ],
+  "published_at": "2026-12-21T17:25:10Z",
+  "round": 19,
+  "season": "E2026",
+  "stage": "early",
+  "terms": "A pick is the side we take, at the line and odds shown when it was published; its line is from its own side (handicap) or over/under (total). A push on a whole-number line is void. A game with no pick is listed with its team news only. Team news: the OUT, likely out and doubtful players at the time."
+}
