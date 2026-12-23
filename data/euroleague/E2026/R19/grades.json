@@ -1,0 +1,133 @@
+{
+  "E2026-R19-ASV-BAR": {
+    "close": {
+      "at": "2026-12-22T18:55:30Z",
+      "away": 1.893,
+      "home": 1.952,
+      "line": 3.5,
+      "minutes_before": 4,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 93,
+      "home": 85
+    },
+    "format": 2,
+    "result": {
+      "margin": -8,
+      "total": 178
+    },
+    "total_close": {
+      "at": "2026-12-22T18:55:30Z",
+      "line": 182.0
+    },
+    "total_pick": {
+      "close_line": 182.0,
+      "clv": 0.0,
+      "outcome": "W",
+      "units": 0.909
+    }
+  },
+  "E2026-R19-BES-ULK": {
+    "close": {
+      "at": "2026-12-22T16:55:30Z",
+      "away": 1.901,
+      "home": 1.99,
+      "line": 5.5,
+      "minutes_before": 4,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 90,
+      "home": 71
+    },
+    "format": 2,
+    "pick": {
+      "close_line": 5.5,
+      "clv": 0.5,
+      "outcome": "L",
+      "units": -1.0
+    },
+    "result": {
+      "margin": -19,
+      "total": 161
+    }
+  },
+  "E2026-R19-HTA-PAR": {
+    "close": {
+      "at": "2026-12-22T18:35:30Z",
+      "away": 1.926,
+      "home": 1.917,
+      "line": -4.5,
+      "minutes_before": 10,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 90,
+      "home": 101
+    },
+    "format": 2,
+    "result": {
+      "margin": 11,
+      "total": 191
+    },
+    "total_close": {
+      "at": "2026-12-22T18:35:30Z",
+      "line": 165.5
+    },
+    "total_pick": {
+      "close_line": 165.5,
+      "clv": -1.0,
+      "outcome": "W",
+      "units": 0.952
+    }
+  },
+  "E2026-R19-MUN-OLY": {
+    "close": {
+      "at": "2026-12-22T18:55:30Z",
+      "away": 1.909,
+      "home": 1.943,
+      "line": 7.5,
+      "minutes_before": 4,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 94,
+      "home": 71
+    },
+    "format": 2,
+    "result": {
+      "margin": -23,
+      "total": 165
+    },
+    "total_close": {
+      "at": "2026-12-22T18:55:30Z",
+      "line": 166.5
+    },
+    "total_pick": {
+      "close_line": 166.5,
+      "clv": -3.0,
+      "outcome": "L",
+      "units": -1.0
+    }
+  },
+  "E2026-R19-VIR-MAD": {
+    "close": {
+      "at": "2026-12-22T19:25:30Z",
+      "away": 1.935,
+      "home": 1.917,
+      "line": 4.5,
+      "minutes_before": 4,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 105,
+      "home": 113
+    },
+    "format": 2,
+    "result": {
+      "margin": 8,
+      "total": 218
+    }
+  }
+}
