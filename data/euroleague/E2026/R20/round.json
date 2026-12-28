@@ -1,0 +1,280 @@
+{
+  "competition": "EuroLeague",
+  "format": 2,
+  "games": [
+    {
+      "away": "PAN",
+      "away_name": "Panathinaikos",
+      "file": "data/euroleague/E2026/R20/calls/20261228T184246Z.json",
+      "format": 2,
+      "home": "ULK",
+      "home_name": "Fenerbahce",
+      "id": "E2026-R20-ULK-PAN",
+      "published_at": "2026-12-28T18:42:46Z",
+      "sha256": "71a41ba978bc5b50f5bfb2954a4f970e76c50fe0f5145bf8c6fb96a4e715313e",
+      "team_news": {
+        "as_of": "2026-12-28T18:41:00Z",
+        "players": [
+          {
+            "club": "ULK",
+            "player": "Nicolo Melli",
+            "status": "out"
+          },
+          {
+            "club": "ULK",
+            "player": "Braxton Key",
+            "status": "doubtful"
+          },
+          {
+            "club": "ULK",
+            "player": "Sertac Sanli",
+            "status": "doubtful"
+          },
+          {
+            "club": "ULK",
+            "player": "Shane Larkin",
+            "status": "doubtful"
+          },
+          {
+            "club": "PAN",
+            "player": "Guerschon Yabusele",
+            "status": "out"
+          },
+          {
+            "club": "PAN",
+            "player": "Nigel Hayes-Davis",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-29T17:45:00Z",
+      "total_pick": {
+        "line": 161.5,
+        "odds": 1.935,
+        "side": "under"
+      }
+    },
+    {
+      "away": "TEL",
+      "away_name": "Maccabi Tel Aviv",
+      "file": "data/euroleague/E2026/R20/calls/20261228T184246Z.json",
+      "format": 2,
+      "home": "HTA",
+      "home_name": "Hapoel Tel Aviv",
+      "id": "E2026-R20-HTA-TEL",
+      "pick": {
+        "line": -7.0,
+        "odds": 1.926,
+        "side": "home",
+        "team": "HTA"
+      },
+      "published_at": "2026-12-28T18:42:46Z",
+      "sha256": "71a41ba978bc5b50f5bfb2954a4f970e76c50fe0f5145bf8c6fb96a4e715313e",
+      "team_news": {
+        "as_of": "2026-12-28T18:41:00Z",
+        "players": [
+          {
+            "club": "HTA",
+            "player": "Bruno Caboclo",
+            "status": "out"
+          },
+          {
+            "club": "HTA",
+            "player": "Tamir Blatt",
+            "status": "out"
+          },
+          {
+            "club": "HTA",
+            "player": "Vasilije Micic",
+            "status": "doubtful"
+          },
+          {
+            "club": "TEL",
+            "player": "Gabriel Lundberg",
+            "status": "out"
+          },
+          {
+            "club": "TEL",
+            "player": "Kamar Baldwin",
+            "status": "out"
+          },
+          {
+            "club": "TEL",
+            "player": "Yam Madar",
+            "status": "doubtful"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-29T19:00:00Z",
+      "total_pick": {
+        "line": 176.0,
+        "odds": 1.952,
+        "side": "over"
+      }
+    },
+    {
+      "away": "PAM",
+      "away_name": "Valencia Basket",
+      "file": "data/euroleague/E2026/R20/calls/20261228T184246Z.json",
+      "format": 2,
+      "home": "BAS",
+      "home_name": "Baskonia",
+      "id": "E2026-R20-BAS-PAM",
+      "published_at": "2026-12-28T18:42:46Z",
+      "sha256": "71a41ba978bc5b50f5bfb2954a4f970e76c50fe0f5145bf8c6fb96a4e715313e",
+      "team_news": {
+        "as_of": "2026-12-28T18:41:00Z",
+        "players": [
+          {
+            "club": "BAS",
+            "player": "Marcio Santos",
+            "status": "out"
+          },
+          {
+            "club": "BAS",
+            "player": "Zacharie Perrin",
+            "status": "out"
+          },
+          {
+            "club": "BAS",
+            "player": "Damion Baugh",
+            "status": "doubtful"
+          },
+          {
+            "club": "PAM",
+            "player": "Nate Reuvers",
+            "status": "out"
+          },
+          {
+            "club": "PAM",
+            "player": "Jasiel Rivero",
+            "status": "doubtful"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-29T19:30:00Z",
+      "total_pick": {
+        "line": 184.5,
+        "odds": 1.917,
+        "side": "under"
+      }
+    },
+    {
+      "away": "ZAL",
+      "away_name": "Zalgiris",
+      "file": "data/euroleague/E2026/R20/calls/20261228T184246Z.json",
+      "format": 2,
+      "home": "PAR",
+      "home_name": "Partizan",
+      "id": "E2026-R20-PAR-ZAL",
+      "published_at": "2026-12-28T18:42:46Z",
+      "sha256": "71a41ba978bc5b50f5bfb2954a4f970e76c50fe0f5145bf8c6fb96a4e715313e",
+      "team_news": {
+        "as_of": "2026-12-28T18:41:00Z",
+        "players": [
+          {
+            "club": "PAR",
+            "player": "Luca Vildoza",
+            "status": "out"
+          },
+          {
+            "club": "PAR",
+            "player": "Vanja Marinkovic",
+            "status": "out"
+          },
+          {
+            "club": "PAR",
+            "player": "Chris Silva",
+            "status": "doubtful"
+          },
+          {
+            "club": "ZAL",
+            "player": "Arnas Butkevicius",
+            "status": "out"
+          },
+          {
+            "club": "ZAL",
+            "player": "Dovydas Giedraitis",
+            "status": "out"
+          },
+          {
+            "club": "ZAL",
+            "player": "Kaodirichi Akobundu-Ehiogu",
+            "status": "out"
+          },
+          {
+            "club": "ZAL",
+            "player": "Maodo Lo",
+            "status": "out"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-29T19:45:00Z",
+      "total_pick": {
+        "line": 169.0,
+        "odds": 1.901,
+        "side": "under"
+      }
+    },
+    {
+      "away": "DUB",
+      "away_name": "Dubai Basketball",
+      "file": "data/euroleague/E2026/R20/calls/20261228T184246Z.json",
+      "format": 2,
+      "home": "MAD",
+      "home_name": "Real Madrid",
+      "id": "E2026-R20-MAD-DUB",
+      "published_at": "2026-12-28T18:42:46Z",
+      "sha256": "71a41ba978bc5b50f5bfb2954a4f970e76c50fe0f5145bf8c6fb96a4e715313e",
+      "team_news": {
+        "as_of": "2026-12-28T18:41:00Z",
+        "players": [
+          {
+            "club": "MAD",
+            "player": "Eli Ndiaye",
+            "status": "out"
+          },
+          {
+            "club": "MAD",
+            "player": "Facundo Campazzo",
+            "status": "out"
+          },
+          {
+            "club": "MAD",
+            "player": "Gabriel Deck",
+            "status": "out"
+          },
+          {
+            "club": "MAD",
+            "player": "Usman Garuba",
+            "status": "out"
+          },
+          {
+            "club": "MAD",
+            "player": "Olivier Sarr",
+            "status": "doubtful"
+          },
+          {
+            "club": "MAD",
+            "player": "Timothe Luwawu-Cabarrot",
+            "status": "doubtful"
+          },
+          {
+            "club": "DUB",
+            "player": "Davion Mintz",
+            "status": "doubtful"
+          },
+          {
+            "club": "DUB",
+            "player": "McKinley Wright IV",
+            "status": "doubtful"
+          }
+        ]
+      },
+      "tip_utc": "2026-12-29T20:00:00Z"
+    }
+  ],
+  "note": "Each game's call is locked in the file named next to it. Check the file against its SHA-256 and its OpenTimestamps proof (.ots); see data/ledger.csv. This summary lists the picks; the locked files are the record.",
+  "round": 20,
+  "season": "E2026"
+}
