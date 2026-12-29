@@ -1,0 +1,143 @@
+{
+  "E2026-R20-BAS-PAM": {
+    "close": {
+      "at": "2026-12-29T19:25:15Z",
+      "away": 1.926,
+      "home": 1.917,
+      "line": 4.0,
+      "minutes_before": 5,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 105,
+      "home": 93
+    },
+    "format": 2,
+    "result": {
+      "margin": -12,
+      "total": 198
+    },
+    "total_close": {
+      "at": "2026-12-29T19:25:15Z",
+      "line": 180.5
+    },
+    "total_pick": {
+      "close_line": 180.5,
+      "clv": 4.0,
+      "outcome": "L",
+      "units": -1.0
+    }
+  },
+  "E2026-R20-HTA-TEL": {
+    "close": {
+      "at": "2026-12-29T18:55:15Z",
+      "away": 1.885,
+      "home": 1.962,
+      "line": -7.5,
+      "minutes_before": 5,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 89,
+      "home": 91
+    },
+    "format": 2,
+    "pick": {
+      "close_line": -7.5,
+      "clv": 0.5,
+      "outcome": "L",
+      "units": -1.0
+    },
+    "result": {
+      "margin": 2,
+      "total": 180
+    },
+    "total_close": {
+      "at": "2026-12-29T18:55:15Z",
+      "line": 175.0
+    },
+    "total_pick": {
+      "close_line": 175.0,
+      "clv": -1.0,
+      "outcome": "W",
+      "units": 0.952
+    }
+  },
+  "E2026-R20-MAD-DUB": {
+    "close": {
+      "at": "2026-12-29T19:55:15Z",
+      "away": 1.893,
+      "home": 1.962,
+      "line": -6.5,
+      "minutes_before": 5,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 102,
+      "home": 88
+    },
+    "format": 2,
+    "result": {
+      "margin": -14,
+      "total": 190
+    }
+  },
+  "E2026-R20-PAR-ZAL": {
+    "close": {
+      "at": "2026-12-29T19:43:31Z",
+      "away": 1.88,
+      "home": 1.98,
+      "line": -2.0,
+      "minutes_before": 1,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 76,
+      "home": 88
+    },
+    "format": 2,
+    "result": {
+      "margin": 12,
+      "total": 164
+    },
+    "total_close": {
+      "at": "2026-12-29T19:43:31Z",
+      "line": 171.0
+    },
+    "total_pick": {
+      "close_line": 171.0,
+      "clv": -2.0,
+      "outcome": "W",
+      "units": 0.901
+    }
+  },
+  "E2026-R20-ULK-PAN": {
+    "close": {
+      "at": "2026-12-29T17:35:15Z",
+      "away": 1.901,
+      "home": 1.943,
+      "line": -5.0,
+      "minutes_before": 10,
+      "source": "Pinnacle"
+    },
+    "final": {
+      "away": 72,
+      "home": 76
+    },
+    "format": 2,
+    "result": {
+      "margin": 4,
+      "total": 148
+    },
+    "total_close": {
+      "at": "2026-12-29T17:35:15Z",
+      "line": 163.0
+    },
+    "total_pick": {
+      "close_line": 163.0,
+      "clv": -1.5,
+      "outcome": "W",
+      "units": 0.935
+    }
+  }
+}
